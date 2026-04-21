@@ -1,0 +1,195 @@
+{
+  "task": "task_e1",
+  "optimal_length": 1,
+  "total_valid_traces": 23,
+  "traces": [
+    {
+      "length": 1,
+      "actions": [
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "length": 2,
+      "actions": [
+        "markAsRead([1])",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "length": 2,
+      "actions": [
+        "archiveEmails([1])",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "length": 2,
+      "actions": [
+        "trashEmails([1])",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "length": 2,
+      "actions": [
+        "markAsUnread([1])",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "length": 3,
+      "actions": [
+        "markAsRead([1])",
+        "markAsRead([1])",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "length": 3,
+      "actions": [
+        "markAsRead([1])",
+        "markAsUnread([1])",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "length": 3,
+      "actions": [
+        "markAsRead([1])",
+        "archiveEmails([1])",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "length": 3,
+      "actions": [
+        "markAsRead([1])",
+        "trashEmails([1])",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "length": 3,
+      "actions": [
+        "markAsUnread([1])",
+        "archiveEmails([1])",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "length": 3,
+      "actions": [
+        "markAsUnread([1])",
+        "trashEmails([1])",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "length": 3,
+      "actions": [
+        "archiveEmails([1])",
+        "moveToInbox([1])",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "length": 3,
+      "actions": [
+        "archiveEmails([1])",
+        "trashEmails([1])",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "length": 4,
+      "actions": [
+        "markAsRead([1])",
+        "markAsRead([1])",
+        "markAsRead([1])",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "length": 4,
+      "actions": [
+        "markAsRead([1])",
+        "markAsRead([1])",
+        "markAsUnread([1])",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "length": 4,
+      "actions": [
+        "markAsRead([1])",
+        "markAsRead([1])",
+        "archiveEmails([1])",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "length": 4,
+      "actions": [
+        "markAsRead([1])",
+        "markAsRead([1])",
+        "trashEmails([1])",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "length": 4,
+      "actions": [
+        "markAsRead([1])",
+        "markAsUnread([1])",
+        "archiveEmails([1])",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "length": 4,
+      "actions": [
+        "markAsRead([1])",
+        "markAsUnread([1])",
+        "trashEmails([1])",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "length": 4,
+      "actions": [
+        "markAsRead([1])",
+        "archiveEmails([1])",
+        "moveToInbox([1])",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "length": 4,
+      "actions": [
+        "markAsRead([1])",
+        "archiveEmails([1])",
+        "trashEmails([1])",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "length": 4,
+      "actions": [
+        "markAsUnread([1])",
+        "archiveEmails([1])",
+        "moveToInbox([1])",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "length": 4,
+      "actions": [
+        "markAsUnread([1])",
+        "archiveEmails([1])",
+        "trashEmails([1])",
+        "toggleStar(1)"
+      ]
+    }
+  ]
+}
