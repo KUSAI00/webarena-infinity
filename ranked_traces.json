@@ -1,0 +1,120 @@
+{
+  "task_id": "task_e1",
+  "ranked_traces": [
+    {
+      "rank": 1,
+      "length": 1,
+      "actions": [
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "rank": 2,
+      "length": 1,
+      "actions": [
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "rank": 3,
+      "length": 2,
+      "actions": [
+        "toggleStar(2)",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "rank": 4,
+      "length": 3,
+      "actions": [
+        "toggleStar(2)",
+        "markAsUnread(1)",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "rank": 5,
+      "length": 4,
+      "actions": [
+        "markAsRead(2)",
+        "archiveEmail(2)",
+        "markAsRead(2)",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "rank": 6,
+      "length": 4,
+      "actions": [
+        "markAsUnread(1)",
+        "markAsUnread(1)",
+        "archiveEmail(2)",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "rank": 7,
+      "length": 8,
+      "actions": [
+        "markAsRead(2)",
+        "toggleStar(2)",
+        "markAsRead(1)",
+        "markAsRead(1)",
+        "markAsRead(1)",
+        "markAsRead(1)",
+        "archiveEmail(2)",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "rank": 8,
+      "length": 10,
+      "actions": [
+        "markAsUnread(1)",
+        "markAsRead(2)",
+        "archiveEmail(2)",
+        "archiveEmail(2)",
+        "archiveEmail(2)",
+        "markAsRead(2)",
+        "archiveEmail(2)",
+        "markAsRead(2)",
+        "markAsRead(2)",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "rank": 9,
+      "length": 10,
+      "actions": [
+        "archiveEmail(2)",
+        "markAsRead(1)",
+        "markAsUnread(1)",
+        "markAsRead(1)",
+        "markAsUnread(1)",
+        "archiveEmail(2)",
+        "markAsRead(1)",
+        "toggleStar(2)",
+        "markAsRead(1)",
+        "toggleStar(1)"
+      ]
+    },
+    {
+      "rank": 10,
+      "length": 12,
+      "actions": [
+        "toggleStar(2)",
+        "markAsRead(2)",
+        "toggleStar(2)",
+        "archiveEmail(2)",
+        "archiveEmail(2)",
+        "archiveEmail(2)",
+        "toggleStar(2)",
+        "archiveEmail(2)",
+        "markAsRead(2)",
+        "markAsUnread(1)",
+        "markAsUnread(1)",
+        "toggleStar(1)"
+      ]
+    }
+  ]
+}
