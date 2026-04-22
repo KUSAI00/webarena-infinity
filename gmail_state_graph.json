@@ -1,0 +1,1582 @@
+{
+  "app": "gmail",
+  "states": [
+    {
+      "id": "inbox",
+      "description": "Inbox view showing list of emails",
+      "type": "list"
+    },
+    {
+      "id": "starred",
+      "description": "Starred view showing list of emails",
+      "type": "list"
+    },
+    {
+      "id": "snoozed",
+      "description": "Snoozed view showing list of emails",
+      "type": "list"
+    },
+    {
+      "id": "sent",
+      "description": "Sent view showing list of emails",
+      "type": "list"
+    },
+    {
+      "id": "drafts",
+      "description": "Drafts view showing list of emails",
+      "type": "list"
+    },
+    {
+      "id": "trash",
+      "description": "Trash view showing list of emails",
+      "type": "list"
+    },
+    {
+      "id": "spam",
+      "description": "Spam view showing list of emails",
+      "type": "list"
+    },
+    {
+      "id": "important",
+      "description": "Important view showing list of emails",
+      "type": "list"
+    },
+    {
+      "id": "allmail",
+      "description": "Allmail view showing list of emails",
+      "type": "list"
+    },
+    {
+      "id": "search",
+      "description": "Search view showing results",
+      "type": "list"
+    },
+    {
+      "id": "email",
+      "description": "Detail view of a specific email thread",
+      "type": "detail"
+    },
+    {
+      "id": "settings",
+      "description": "Settings page",
+      "type": "detail"
+    },
+    {
+      "id": "compose",
+      "description": "Compose new email form overlay",
+      "type": "form"
+    },
+    {
+      "id": "quick_settings",
+      "description": "Quick settings overlay",
+      "type": "form"
+    },
+    {
+      "id": "filter",
+      "description": "Dialog for Filter",
+      "type": "form"
+    },
+    {
+      "id": "create_label",
+      "description": "Dialog for CreateLabel",
+      "type": "form"
+    },
+    {
+      "id": "edit_label",
+      "description": "Dialog for EditLabel",
+      "type": "form"
+    },
+    {
+      "id": "filter",
+      "description": "Dialog for Filter",
+      "type": "form"
+    },
+    {
+      "id": "filter",
+      "description": "Dialog for Filter",
+      "type": "form"
+    },
+    {
+      "id": "create_label",
+      "description": "Dialog for CreateLabel",
+      "type": "form"
+    },
+    {
+      "id": "edit_label",
+      "description": "Dialog for EditLabel",
+      "type": "form"
+    },
+    {
+      "id": "filter",
+      "description": "Dialog for Filter",
+      "type": "form"
+    }
+  ],
+  "actions": [
+    {
+      "id": "reply",
+      "from_state": "inbox",
+      "to_state": "inbox",
+      "description": "Perform reply"
+    },
+    {
+      "id": "reply",
+      "from_state": "starred",
+      "to_state": "starred",
+      "description": "Perform reply"
+    },
+    {
+      "id": "reply",
+      "from_state": "snoozed",
+      "to_state": "snoozed",
+      "description": "Perform reply"
+    },
+    {
+      "id": "reply",
+      "from_state": "sent",
+      "to_state": "sent",
+      "description": "Perform reply"
+    },
+    {
+      "id": "reply",
+      "from_state": "drafts",
+      "to_state": "drafts",
+      "description": "Perform reply"
+    },
+    {
+      "id": "reply",
+      "from_state": "trash",
+      "to_state": "trash",
+      "description": "Perform reply"
+    },
+    {
+      "id": "reply",
+      "from_state": "spam",
+      "to_state": "spam",
+      "description": "Perform reply"
+    },
+    {
+      "id": "reply",
+      "from_state": "important",
+      "to_state": "important",
+      "description": "Perform reply"
+    },
+    {
+      "id": "reply",
+      "from_state": "allmail",
+      "to_state": "allmail",
+      "description": "Perform reply"
+    },
+    {
+      "id": "reply",
+      "from_state": "search",
+      "to_state": "search",
+      "description": "Perform reply"
+    },
+    {
+      "id": "reply",
+      "from_state": "email",
+      "to_state": "email",
+      "description": "Perform reply"
+    },
+    {
+      "id": "reply-all",
+      "from_state": "inbox",
+      "to_state": "inbox",
+      "description": "Perform reply-all"
+    },
+    {
+      "id": "reply-all",
+      "from_state": "starred",
+      "to_state": "starred",
+      "description": "Perform reply-all"
+    },
+    {
+      "id": "reply-all",
+      "from_state": "snoozed",
+      "to_state": "snoozed",
+      "description": "Perform reply-all"
+    },
+    {
+      "id": "reply-all",
+      "from_state": "sent",
+      "to_state": "sent",
+      "description": "Perform reply-all"
+    },
+    {
+      "id": "reply-all",
+      "from_state": "drafts",
+      "to_state": "drafts",
+      "description": "Perform reply-all"
+    },
+    {
+      "id": "reply-all",
+      "from_state": "trash",
+      "to_state": "trash",
+      "description": "Perform reply-all"
+    },
+    {
+      "id": "reply-all",
+      "from_state": "spam",
+      "to_state": "spam",
+      "description": "Perform reply-all"
+    },
+    {
+      "id": "reply-all",
+      "from_state": "important",
+      "to_state": "important",
+      "description": "Perform reply-all"
+    },
+    {
+      "id": "reply-all",
+      "from_state": "allmail",
+      "to_state": "allmail",
+      "description": "Perform reply-all"
+    },
+    {
+      "id": "reply-all",
+      "from_state": "search",
+      "to_state": "search",
+      "description": "Perform reply-all"
+    },
+    {
+      "id": "reply-all",
+      "from_state": "email",
+      "to_state": "email",
+      "description": "Perform reply-all"
+    },
+    {
+      "id": "forward",
+      "from_state": "inbox",
+      "to_state": "inbox",
+      "description": "Perform forward"
+    },
+    {
+      "id": "forward",
+      "from_state": "starred",
+      "to_state": "starred",
+      "description": "Perform forward"
+    },
+    {
+      "id": "forward",
+      "from_state": "snoozed",
+      "to_state": "snoozed",
+      "description": "Perform forward"
+    },
+    {
+      "id": "forward",
+      "from_state": "sent",
+      "to_state": "sent",
+      "description": "Perform forward"
+    },
+    {
+      "id": "forward",
+      "from_state": "drafts",
+      "to_state": "drafts",
+      "description": "Perform forward"
+    },
+    {
+      "id": "forward",
+      "from_state": "trash",
+      "to_state": "trash",
+      "description": "Perform forward"
+    },
+    {
+      "id": "forward",
+      "from_state": "spam",
+      "to_state": "spam",
+      "description": "Perform forward"
+    },
+    {
+      "id": "forward",
+      "from_state": "important",
+      "to_state": "important",
+      "description": "Perform forward"
+    },
+    {
+      "id": "forward",
+      "from_state": "allmail",
+      "to_state": "allmail",
+      "description": "Perform forward"
+    },
+    {
+      "id": "forward",
+      "from_state": "search",
+      "to_state": "search",
+      "description": "Perform forward"
+    },
+    {
+      "id": "forward",
+      "from_state": "email",
+      "to_state": "email",
+      "description": "Perform forward"
+    },
+    {
+      "id": "navigate-starred",
+      "from_state": "inbox",
+      "to_state": "starred",
+      "description": "Navigate to starred"
+    },
+    {
+      "id": "navigate-snoozed",
+      "from_state": "inbox",
+      "to_state": "snoozed",
+      "description": "Navigate to snoozed"
+    },
+    {
+      "id": "navigate-sent",
+      "from_state": "inbox",
+      "to_state": "sent",
+      "description": "Navigate to sent"
+    },
+    {
+      "id": "navigate-drafts",
+      "from_state": "inbox",
+      "to_state": "drafts",
+      "description": "Navigate to drafts"
+    },
+    {
+      "id": "navigate-important",
+      "from_state": "inbox",
+      "to_state": "important",
+      "description": "Navigate to important"
+    },
+    {
+      "id": "navigate-allmail",
+      "from_state": "inbox",
+      "to_state": "allmail",
+      "description": "Navigate to allmail"
+    },
+    {
+      "id": "navigate-spam",
+      "from_state": "inbox",
+      "to_state": "spam",
+      "description": "Navigate to spam"
+    },
+    {
+      "id": "navigate-trash",
+      "from_state": "inbox",
+      "to_state": "trash",
+      "description": "Navigate to trash"
+    },
+    {
+      "id": "navigate-inbox",
+      "from_state": "starred",
+      "to_state": "inbox",
+      "description": "Navigate to inbox"
+    },
+    {
+      "id": "navigate-snoozed",
+      "from_state": "starred",
+      "to_state": "snoozed",
+      "description": "Navigate to snoozed"
+    },
+    {
+      "id": "navigate-sent",
+      "from_state": "starred",
+      "to_state": "sent",
+      "description": "Navigate to sent"
+    },
+    {
+      "id": "navigate-drafts",
+      "from_state": "starred",
+      "to_state": "drafts",
+      "description": "Navigate to drafts"
+    },
+    {
+      "id": "navigate-important",
+      "from_state": "starred",
+      "to_state": "important",
+      "description": "Navigate to important"
+    },
+    {
+      "id": "navigate-allmail",
+      "from_state": "starred",
+      "to_state": "allmail",
+      "description": "Navigate to allmail"
+    },
+    {
+      "id": "navigate-spam",
+      "from_state": "starred",
+      "to_state": "spam",
+      "description": "Navigate to spam"
+    },
+    {
+      "id": "navigate-trash",
+      "from_state": "starred",
+      "to_state": "trash",
+      "description": "Navigate to trash"
+    },
+    {
+      "id": "navigate-inbox",
+      "from_state": "snoozed",
+      "to_state": "inbox",
+      "description": "Navigate to inbox"
+    },
+    {
+      "id": "navigate-starred",
+      "from_state": "snoozed",
+      "to_state": "starred",
+      "description": "Navigate to starred"
+    },
+    {
+      "id": "navigate-sent",
+      "from_state": "snoozed",
+      "to_state": "sent",
+      "description": "Navigate to sent"
+    },
+    {
+      "id": "navigate-drafts",
+      "from_state": "snoozed",
+      "to_state": "drafts",
+      "description": "Navigate to drafts"
+    },
+    {
+      "id": "navigate-important",
+      "from_state": "snoozed",
+      "to_state": "important",
+      "description": "Navigate to important"
+    },
+    {
+      "id": "navigate-allmail",
+      "from_state": "snoozed",
+      "to_state": "allmail",
+      "description": "Navigate to allmail"
+    },
+    {
+      "id": "navigate-spam",
+      "from_state": "snoozed",
+      "to_state": "spam",
+      "description": "Navigate to spam"
+    },
+    {
+      "id": "navigate-trash",
+      "from_state": "snoozed",
+      "to_state": "trash",
+      "description": "Navigate to trash"
+    },
+    {
+      "id": "navigate-inbox",
+      "from_state": "sent",
+      "to_state": "inbox",
+      "description": "Navigate to inbox"
+    },
+    {
+      "id": "navigate-starred",
+      "from_state": "sent",
+      "to_state": "starred",
+      "description": "Navigate to starred"
+    },
+    {
+      "id": "navigate-snoozed",
+      "from_state": "sent",
+      "to_state": "snoozed",
+      "description": "Navigate to snoozed"
+    },
+    {
+      "id": "navigate-drafts",
+      "from_state": "sent",
+      "to_state": "drafts",
+      "description": "Navigate to drafts"
+    },
+    {
+      "id": "navigate-important",
+      "from_state": "sent",
+      "to_state": "important",
+      "description": "Navigate to important"
+    },
+    {
+      "id": "navigate-allmail",
+      "from_state": "sent",
+      "to_state": "allmail",
+      "description": "Navigate to allmail"
+    },
+    {
+      "id": "navigate-spam",
+      "from_state": "sent",
+      "to_state": "spam",
+      "description": "Navigate to spam"
+    },
+    {
+      "id": "navigate-trash",
+      "from_state": "sent",
+      "to_state": "trash",
+      "description": "Navigate to trash"
+    },
+    {
+      "id": "navigate-inbox",
+      "from_state": "drafts",
+      "to_state": "inbox",
+      "description": "Navigate to inbox"
+    },
+    {
+      "id": "navigate-starred",
+      "from_state": "drafts",
+      "to_state": "starred",
+      "description": "Navigate to starred"
+    },
+    {
+      "id": "navigate-snoozed",
+      "from_state": "drafts",
+      "to_state": "snoozed",
+      "description": "Navigate to snoozed"
+    },
+    {
+      "id": "navigate-sent",
+      "from_state": "drafts",
+      "to_state": "sent",
+      "description": "Navigate to sent"
+    },
+    {
+      "id": "navigate-important",
+      "from_state": "drafts",
+      "to_state": "important",
+      "description": "Navigate to important"
+    },
+    {
+      "id": "navigate-allmail",
+      "from_state": "drafts",
+      "to_state": "allmail",
+      "description": "Navigate to allmail"
+    },
+    {
+      "id": "navigate-spam",
+      "from_state": "drafts",
+      "to_state": "spam",
+      "description": "Navigate to spam"
+    },
+    {
+      "id": "navigate-trash",
+      "from_state": "drafts",
+      "to_state": "trash",
+      "description": "Navigate to trash"
+    },
+    {
+      "id": "navigate-inbox",
+      "from_state": "important",
+      "to_state": "inbox",
+      "description": "Navigate to inbox"
+    },
+    {
+      "id": "navigate-starred",
+      "from_state": "important",
+      "to_state": "starred",
+      "description": "Navigate to starred"
+    },
+    {
+      "id": "navigate-snoozed",
+      "from_state": "important",
+      "to_state": "snoozed",
+      "description": "Navigate to snoozed"
+    },
+    {
+      "id": "navigate-sent",
+      "from_state": "important",
+      "to_state": "sent",
+      "description": "Navigate to sent"
+    },
+    {
+      "id": "navigate-drafts",
+      "from_state": "important",
+      "to_state": "drafts",
+      "description": "Navigate to drafts"
+    },
+    {
+      "id": "navigate-allmail",
+      "from_state": "important",
+      "to_state": "allmail",
+      "description": "Navigate to allmail"
+    },
+    {
+      "id": "navigate-spam",
+      "from_state": "important",
+      "to_state": "spam",
+      "description": "Navigate to spam"
+    },
+    {
+      "id": "navigate-trash",
+      "from_state": "important",
+      "to_state": "trash",
+      "description": "Navigate to trash"
+    },
+    {
+      "id": "navigate-inbox",
+      "from_state": "allmail",
+      "to_state": "inbox",
+      "description": "Navigate to inbox"
+    },
+    {
+      "id": "navigate-starred",
+      "from_state": "allmail",
+      "to_state": "starred",
+      "description": "Navigate to starred"
+    },
+    {
+      "id": "navigate-snoozed",
+      "from_state": "allmail",
+      "to_state": "snoozed",
+      "description": "Navigate to snoozed"
+    },
+    {
+      "id": "navigate-sent",
+      "from_state": "allmail",
+      "to_state": "sent",
+      "description": "Navigate to sent"
+    },
+    {
+      "id": "navigate-drafts",
+      "from_state": "allmail",
+      "to_state": "drafts",
+      "description": "Navigate to drafts"
+    },
+    {
+      "id": "navigate-important",
+      "from_state": "allmail",
+      "to_state": "important",
+      "description": "Navigate to important"
+    },
+    {
+      "id": "navigate-spam",
+      "from_state": "allmail",
+      "to_state": "spam",
+      "description": "Navigate to spam"
+    },
+    {
+      "id": "navigate-trash",
+      "from_state": "allmail",
+      "to_state": "trash",
+      "description": "Navigate to trash"
+    },
+    {
+      "id": "navigate-inbox",
+      "from_state": "spam",
+      "to_state": "inbox",
+      "description": "Navigate to inbox"
+    },
+    {
+      "id": "navigate-starred",
+      "from_state": "spam",
+      "to_state": "starred",
+      "description": "Navigate to starred"
+    },
+    {
+      "id": "navigate-snoozed",
+      "from_state": "spam",
+      "to_state": "snoozed",
+      "description": "Navigate to snoozed"
+    },
+    {
+      "id": "navigate-sent",
+      "from_state": "spam",
+      "to_state": "sent",
+      "description": "Navigate to sent"
+    },
+    {
+      "id": "navigate-drafts",
+      "from_state": "spam",
+      "to_state": "drafts",
+      "description": "Navigate to drafts"
+    },
+    {
+      "id": "navigate-important",
+      "from_state": "spam",
+      "to_state": "important",
+      "description": "Navigate to important"
+    },
+    {
+      "id": "navigate-allmail",
+      "from_state": "spam",
+      "to_state": "allmail",
+      "description": "Navigate to allmail"
+    },
+    {
+      "id": "navigate-trash",
+      "from_state": "spam",
+      "to_state": "trash",
+      "description": "Navigate to trash"
+    },
+    {
+      "id": "navigate-inbox",
+      "from_state": "trash",
+      "to_state": "inbox",
+      "description": "Navigate to inbox"
+    },
+    {
+      "id": "navigate-starred",
+      "from_state": "trash",
+      "to_state": "starred",
+      "description": "Navigate to starred"
+    },
+    {
+      "id": "navigate-snoozed",
+      "from_state": "trash",
+      "to_state": "snoozed",
+      "description": "Navigate to snoozed"
+    },
+    {
+      "id": "navigate-sent",
+      "from_state": "trash",
+      "to_state": "sent",
+      "description": "Navigate to sent"
+    },
+    {
+      "id": "navigate-drafts",
+      "from_state": "trash",
+      "to_state": "drafts",
+      "description": "Navigate to drafts"
+    },
+    {
+      "id": "navigate-important",
+      "from_state": "trash",
+      "to_state": "important",
+      "description": "Navigate to important"
+    },
+    {
+      "id": "navigate-allmail",
+      "from_state": "trash",
+      "to_state": "allmail",
+      "description": "Navigate to allmail"
+    },
+    {
+      "id": "navigate-spam",
+      "from_state": "trash",
+      "to_state": "spam",
+      "description": "Navigate to spam"
+    },
+    {
+      "id": "navigate-inbox",
+      "from_state": "email",
+      "to_state": "inbox",
+      "description": "Navigate to inbox"
+    },
+    {
+      "id": "navigate-starred",
+      "from_state": "email",
+      "to_state": "starred",
+      "description": "Navigate to starred"
+    },
+    {
+      "id": "navigate-snoozed",
+      "from_state": "email",
+      "to_state": "snoozed",
+      "description": "Navigate to snoozed"
+    },
+    {
+      "id": "navigate-sent",
+      "from_state": "email",
+      "to_state": "sent",
+      "description": "Navigate to sent"
+    },
+    {
+      "id": "navigate-drafts",
+      "from_state": "email",
+      "to_state": "drafts",
+      "description": "Navigate to drafts"
+    },
+    {
+      "id": "navigate-important",
+      "from_state": "email",
+      "to_state": "important",
+      "description": "Navigate to important"
+    },
+    {
+      "id": "navigate-allmail",
+      "from_state": "email",
+      "to_state": "allmail",
+      "description": "Navigate to allmail"
+    },
+    {
+      "id": "navigate-spam",
+      "from_state": "email",
+      "to_state": "spam",
+      "description": "Navigate to spam"
+    },
+    {
+      "id": "navigate-trash",
+      "from_state": "email",
+      "to_state": "trash",
+      "description": "Navigate to trash"
+    },
+    {
+      "id": "navigate-inbox",
+      "from_state": "settings",
+      "to_state": "inbox",
+      "description": "Navigate to inbox"
+    },
+    {
+      "id": "navigate-starred",
+      "from_state": "settings",
+      "to_state": "starred",
+      "description": "Navigate to starred"
+    },
+    {
+      "id": "navigate-snoozed",
+      "from_state": "settings",
+      "to_state": "snoozed",
+      "description": "Navigate to snoozed"
+    },
+    {
+      "id": "navigate-sent",
+      "from_state": "settings",
+      "to_state": "sent",
+      "description": "Navigate to sent"
+    },
+    {
+      "id": "navigate-drafts",
+      "from_state": "settings",
+      "to_state": "drafts",
+      "description": "Navigate to drafts"
+    },
+    {
+      "id": "navigate-important",
+      "from_state": "settings",
+      "to_state": "important",
+      "description": "Navigate to important"
+    },
+    {
+      "id": "navigate-allmail",
+      "from_state": "settings",
+      "to_state": "allmail",
+      "description": "Navigate to allmail"
+    },
+    {
+      "id": "navigate-spam",
+      "from_state": "settings",
+      "to_state": "spam",
+      "description": "Navigate to spam"
+    },
+    {
+      "id": "navigate-trash",
+      "from_state": "settings",
+      "to_state": "trash",
+      "description": "Navigate to trash"
+    },
+    {
+      "id": "open_email",
+      "from_state": "inbox",
+      "to_state": "email",
+      "description": "Open email thread"
+    },
+    {
+      "id": "open_email",
+      "from_state": "starred",
+      "to_state": "email",
+      "description": "Open email thread"
+    },
+    {
+      "id": "open_email",
+      "from_state": "snoozed",
+      "to_state": "email",
+      "description": "Open email thread"
+    },
+    {
+      "id": "open_email",
+      "from_state": "sent",
+      "to_state": "email",
+      "description": "Open email thread"
+    },
+    {
+      "id": "open_email",
+      "from_state": "drafts",
+      "to_state": "email",
+      "description": "Open email thread"
+    },
+    {
+      "id": "open_email",
+      "from_state": "trash",
+      "to_state": "email",
+      "description": "Open email thread"
+    },
+    {
+      "id": "open_email",
+      "from_state": "spam",
+      "to_state": "email",
+      "description": "Open email thread"
+    },
+    {
+      "id": "open_email",
+      "from_state": "important",
+      "to_state": "email",
+      "description": "Open email thread"
+    },
+    {
+      "id": "open_email",
+      "from_state": "allmail",
+      "to_state": "email",
+      "description": "Open email thread"
+    },
+    {
+      "id": "open_email",
+      "from_state": "search",
+      "to_state": "email",
+      "description": "Open email thread"
+    }
+  ],
+  "transitions": [
+    {
+      "from": "inbox",
+      "action": "reply",
+      "to": "inbox"
+    },
+    {
+      "from": "starred",
+      "action": "reply",
+      "to": "starred"
+    },
+    {
+      "from": "snoozed",
+      "action": "reply",
+      "to": "snoozed"
+    },
+    {
+      "from": "sent",
+      "action": "reply",
+      "to": "sent"
+    },
+    {
+      "from": "drafts",
+      "action": "reply",
+      "to": "drafts"
+    },
+    {
+      "from": "trash",
+      "action": "reply",
+      "to": "trash"
+    },
+    {
+      "from": "spam",
+      "action": "reply",
+      "to": "spam"
+    },
+    {
+      "from": "important",
+      "action": "reply",
+      "to": "important"
+    },
+    {
+      "from": "allmail",
+      "action": "reply",
+      "to": "allmail"
+    },
+    {
+      "from": "search",
+      "action": "reply",
+      "to": "search"
+    },
+    {
+      "from": "email",
+      "action": "reply",
+      "to": "email"
+    },
+    {
+      "from": "inbox",
+      "action": "reply-all",
+      "to": "inbox"
+    },
+    {
+      "from": "starred",
+      "action": "reply-all",
+      "to": "starred"
+    },
+    {
+      "from": "snoozed",
+      "action": "reply-all",
+      "to": "snoozed"
+    },
+    {
+      "from": "sent",
+      "action": "reply-all",
+      "to": "sent"
+    },
+    {
+      "from": "drafts",
+      "action": "reply-all",
+      "to": "drafts"
+    },
+    {
+      "from": "trash",
+      "action": "reply-all",
+      "to": "trash"
+    },
+    {
+      "from": "spam",
+      "action": "reply-all",
+      "to": "spam"
+    },
+    {
+      "from": "important",
+      "action": "reply-all",
+      "to": "important"
+    },
+    {
+      "from": "allmail",
+      "action": "reply-all",
+      "to": "allmail"
+    },
+    {
+      "from": "search",
+      "action": "reply-all",
+      "to": "search"
+    },
+    {
+      "from": "email",
+      "action": "reply-all",
+      "to": "email"
+    },
+    {
+      "from": "inbox",
+      "action": "forward",
+      "to": "inbox"
+    },
+    {
+      "from": "starred",
+      "action": "forward",
+      "to": "starred"
+    },
+    {
+      "from": "snoozed",
+      "action": "forward",
+      "to": "snoozed"
+    },
+    {
+      "from": "sent",
+      "action": "forward",
+      "to": "sent"
+    },
+    {
+      "from": "drafts",
+      "action": "forward",
+      "to": "drafts"
+    },
+    {
+      "from": "trash",
+      "action": "forward",
+      "to": "trash"
+    },
+    {
+      "from": "spam",
+      "action": "forward",
+      "to": "spam"
+    },
+    {
+      "from": "important",
+      "action": "forward",
+      "to": "important"
+    },
+    {
+      "from": "allmail",
+      "action": "forward",
+      "to": "allmail"
+    },
+    {
+      "from": "search",
+      "action": "forward",
+      "to": "search"
+    },
+    {
+      "from": "email",
+      "action": "forward",
+      "to": "email"
+    },
+    {
+      "from": "inbox",
+      "action": "navigate-starred",
+      "to": "starred"
+    },
+    {
+      "from": "inbox",
+      "action": "navigate-snoozed",
+      "to": "snoozed"
+    },
+    {
+      "from": "inbox",
+      "action": "navigate-sent",
+      "to": "sent"
+    },
+    {
+      "from": "inbox",
+      "action": "navigate-drafts",
+      "to": "drafts"
+    },
+    {
+      "from": "inbox",
+      "action": "navigate-important",
+      "to": "important"
+    },
+    {
+      "from": "inbox",
+      "action": "navigate-allmail",
+      "to": "allmail"
+    },
+    {
+      "from": "inbox",
+      "action": "navigate-spam",
+      "to": "spam"
+    },
+    {
+      "from": "inbox",
+      "action": "navigate-trash",
+      "to": "trash"
+    },
+    {
+      "from": "starred",
+      "action": "navigate-inbox",
+      "to": "inbox"
+    },
+    {
+      "from": "starred",
+      "action": "navigate-snoozed",
+      "to": "snoozed"
+    },
+    {
+      "from": "starred",
+      "action": "navigate-sent",
+      "to": "sent"
+    },
+    {
+      "from": "starred",
+      "action": "navigate-drafts",
+      "to": "drafts"
+    },
+    {
+      "from": "starred",
+      "action": "navigate-important",
+      "to": "important"
+    },
+    {
+      "from": "starred",
+      "action": "navigate-allmail",
+      "to": "allmail"
+    },
+    {
+      "from": "starred",
+      "action": "navigate-spam",
+      "to": "spam"
+    },
+    {
+      "from": "starred",
+      "action": "navigate-trash",
+      "to": "trash"
+    },
+    {
+      "from": "snoozed",
+      "action": "navigate-inbox",
+      "to": "inbox"
+    },
+    {
+      "from": "snoozed",
+      "action": "navigate-starred",
+      "to": "starred"
+    },
+    {
+      "from": "snoozed",
+      "action": "navigate-sent",
+      "to": "sent"
+    },
+    {
+      "from": "snoozed",
+      "action": "navigate-drafts",
+      "to": "drafts"
+    },
+    {
+      "from": "snoozed",
+      "action": "navigate-important",
+      "to": "important"
+    },
+    {
+      "from": "snoozed",
+      "action": "navigate-allmail",
+      "to": "allmail"
+    },
+    {
+      "from": "snoozed",
+      "action": "navigate-spam",
+      "to": "spam"
+    },
+    {
+      "from": "snoozed",
+      "action": "navigate-trash",
+      "to": "trash"
+    },
+    {
+      "from": "sent",
+      "action": "navigate-inbox",
+      "to": "inbox"
+    },
+    {
+      "from": "sent",
+      "action": "navigate-starred",
+      "to": "starred"
+    },
+    {
+      "from": "sent",
+      "action": "navigate-snoozed",
+      "to": "snoozed"
+    },
+    {
+      "from": "sent",
+      "action": "navigate-drafts",
+      "to": "drafts"
+    },
+    {
+      "from": "sent",
+      "action": "navigate-important",
+      "to": "important"
+    },
+    {
+      "from": "sent",
+      "action": "navigate-allmail",
+      "to": "allmail"
+    },
+    {
+      "from": "sent",
+      "action": "navigate-spam",
+      "to": "spam"
+    },
+    {
+      "from": "sent",
+      "action": "navigate-trash",
+      "to": "trash"
+    },
+    {
+      "from": "drafts",
+      "action": "navigate-inbox",
+      "to": "inbox"
+    },
+    {
+      "from": "drafts",
+      "action": "navigate-starred",
+      "to": "starred"
+    },
+    {
+      "from": "drafts",
+      "action": "navigate-snoozed",
+      "to": "snoozed"
+    },
+    {
+      "from": "drafts",
+      "action": "navigate-sent",
+      "to": "sent"
+    },
+    {
+      "from": "drafts",
+      "action": "navigate-important",
+      "to": "important"
+    },
+    {
+      "from": "drafts",
+      "action": "navigate-allmail",
+      "to": "allmail"
+    },
+    {
+      "from": "drafts",
+      "action": "navigate-spam",
+      "to": "spam"
+    },
+    {
+      "from": "drafts",
+      "action": "navigate-trash",
+      "to": "trash"
+    },
+    {
+      "from": "important",
+      "action": "navigate-inbox",
+      "to": "inbox"
+    },
+    {
+      "from": "important",
+      "action": "navigate-starred",
+      "to": "starred"
+    },
+    {
+      "from": "important",
+      "action": "navigate-snoozed",
+      "to": "snoozed"
+    },
+    {
+      "from": "important",
+      "action": "navigate-sent",
+      "to": "sent"
+    },
+    {
+      "from": "important",
+      "action": "navigate-drafts",
+      "to": "drafts"
+    },
+    {
+      "from": "important",
+      "action": "navigate-allmail",
+      "to": "allmail"
+    },
+    {
+      "from": "important",
+      "action": "navigate-spam",
+      "to": "spam"
+    },
+    {
+      "from": "important",
+      "action": "navigate-trash",
+      "to": "trash"
+    },
+    {
+      "from": "allmail",
+      "action": "navigate-inbox",
+      "to": "inbox"
+    },
+    {
+      "from": "allmail",
+      "action": "navigate-starred",
+      "to": "starred"
+    },
+    {
+      "from": "allmail",
+      "action": "navigate-snoozed",
+      "to": "snoozed"
+    },
+    {
+      "from": "allmail",
+      "action": "navigate-sent",
+      "to": "sent"
+    },
+    {
+      "from": "allmail",
+      "action": "navigate-drafts",
+      "to": "drafts"
+    },
+    {
+      "from": "allmail",
+      "action": "navigate-important",
+      "to": "important"
+    },
+    {
+      "from": "allmail",
+      "action": "navigate-spam",
+      "to": "spam"
+    },
+    {
+      "from": "allmail",
+      "action": "navigate-trash",
+      "to": "trash"
+    },
+    {
+      "from": "spam",
+      "action": "navigate-inbox",
+      "to": "inbox"
+    },
+    {
+      "from": "spam",
+      "action": "navigate-starred",
+      "to": "starred"
+    },
+    {
+      "from": "spam",
+      "action": "navigate-snoozed",
+      "to": "snoozed"
+    },
+    {
+      "from": "spam",
+      "action": "navigate-sent",
+      "to": "sent"
+    },
+    {
+      "from": "spam",
+      "action": "navigate-drafts",
+      "to": "drafts"
+    },
+    {
+      "from": "spam",
+      "action": "navigate-important",
+      "to": "important"
+    },
+    {
+      "from": "spam",
+      "action": "navigate-allmail",
+      "to": "allmail"
+    },
+    {
+      "from": "spam",
+      "action": "navigate-trash",
+      "to": "trash"
+    },
+    {
+      "from": "trash",
+      "action": "navigate-inbox",
+      "to": "inbox"
+    },
+    {
+      "from": "trash",
+      "action": "navigate-starred",
+      "to": "starred"
+    },
+    {
+      "from": "trash",
+      "action": "navigate-snoozed",
+      "to": "snoozed"
+    },
+    {
+      "from": "trash",
+      "action": "navigate-sent",
+      "to": "sent"
+    },
+    {
+      "from": "trash",
+      "action": "navigate-drafts",
+      "to": "drafts"
+    },
+    {
+      "from": "trash",
+      "action": "navigate-important",
+      "to": "important"
+    },
+    {
+      "from": "trash",
+      "action": "navigate-allmail",
+      "to": "allmail"
+    },
+    {
+      "from": "trash",
+      "action": "navigate-spam",
+      "to": "spam"
+    },
+    {
+      "from": "email",
+      "action": "navigate-inbox",
+      "to": "inbox"
+    },
+    {
+      "from": "email",
+      "action": "navigate-starred",
+      "to": "starred"
+    },
+    {
+      "from": "email",
+      "action": "navigate-snoozed",
+      "to": "snoozed"
+    },
+    {
+      "from": "email",
+      "action": "navigate-sent",
+      "to": "sent"
+    },
+    {
+      "from": "email",
+      "action": "navigate-drafts",
+      "to": "drafts"
+    },
+    {
+      "from": "email",
+      "action": "navigate-important",
+      "to": "important"
+    },
+    {
+      "from": "email",
+      "action": "navigate-allmail",
+      "to": "allmail"
+    },
+    {
+      "from": "email",
+      "action": "navigate-spam",
+      "to": "spam"
+    },
+    {
+      "from": "email",
+      "action": "navigate-trash",
+      "to": "trash"
+    },
+    {
+      "from": "settings",
+      "action": "navigate-inbox",
+      "to": "inbox"
+    },
+    {
+      "from": "settings",
+      "action": "navigate-starred",
+      "to": "starred"
+    },
+    {
+      "from": "settings",
+      "action": "navigate-snoozed",
+      "to": "snoozed"
+    },
+    {
+      "from": "settings",
+      "action": "navigate-sent",
+      "to": "sent"
+    },
+    {
+      "from": "settings",
+      "action": "navigate-drafts",
+      "to": "drafts"
+    },
+    {
+      "from": "settings",
+      "action": "navigate-important",
+      "to": "important"
+    },
+    {
+      "from": "settings",
+      "action": "navigate-allmail",
+      "to": "allmail"
+    },
+    {
+      "from": "settings",
+      "action": "navigate-spam",
+      "to": "spam"
+    },
+    {
+      "from": "settings",
+      "action": "navigate-trash",
+      "to": "trash"
+    },
+    {
+      "from": "inbox",
+      "action": "open_email",
+      "to": "email"
+    },
+    {
+      "from": "starred",
+      "action": "open_email",
+      "to": "email"
+    },
+    {
+      "from": "snoozed",
+      "action": "open_email",
+      "to": "email"
+    },
+    {
+      "from": "sent",
+      "action": "open_email",
+      "to": "email"
+    },
+    {
+      "from": "drafts",
+      "action": "open_email",
+      "to": "email"
+    },
+    {
+      "from": "trash",
+      "action": "open_email",
+      "to": "email"
+    },
+    {
+      "from": "spam",
+      "action": "open_email",
+      "to": "email"
+    },
+    {
+      "from": "important",
+      "action": "open_email",
+      "to": "email"
+    },
+    {
+      "from": "allmail",
+      "action": "open_email",
+      "to": "email"
+    },
+    {
+      "from": "search",
+      "action": "open_email",
+      "to": "email"
+    }
+  ]
+}
