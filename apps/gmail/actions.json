@@ -1,0 +1,209 @@
+[
+  {
+    "name": "searchEmails",
+    "parameters": [
+      "query"
+    ]
+  },
+  {
+    "name": "markAsRead",
+    "parameters": [
+      "emailIds"
+    ]
+  },
+  {
+    "name": "markAsUnread",
+    "parameters": [
+      "emailIds"
+    ]
+  },
+  {
+    "name": "toggleStar",
+    "parameters": [
+      "emailId"
+    ]
+  },
+  {
+    "name": "cycleStar",
+    "parameters": [
+      "emailId"
+    ]
+  },
+  {
+    "name": "toggleImportant",
+    "parameters": [
+      "emailId"
+    ]
+  },
+  {
+    "name": "archiveEmails",
+    "parameters": [
+      "emailIds"
+    ]
+  },
+  {
+    "name": "moveToInbox",
+    "parameters": [
+      "emailIds"
+    ]
+  },
+  {
+    "name": "trashEmails",
+    "parameters": [
+      "emailIds"
+    ]
+  },
+  {
+    "name": "deleteForever",
+    "parameters": [
+      "emailIds"
+    ]
+  },
+  {
+    "name": "emptyTrash",
+    "parameters": []
+  },
+  {
+    "name": "emptySpam",
+    "parameters": []
+  },
+  {
+    "name": "markAsSpam",
+    "parameters": [
+      "emailIds"
+    ]
+  },
+  {
+    "name": "unmarkSpam",
+    "parameters": [
+      "emailIds"
+    ]
+  },
+  {
+    "name": "snoozeEmails",
+    "parameters": [
+      "emailIds",
+      "snoozeUntil"
+    ]
+  },
+  {
+    "name": "unsnoozeEmails",
+    "parameters": [
+      "emailIds"
+    ]
+  },
+  {
+    "name": "muteEmails",
+    "parameters": [
+      "emailIds"
+    ]
+  },
+  {
+    "name": "addLabel",
+    "parameters": [
+      "emailIds",
+      "labelId"
+    ]
+  },
+  {
+    "name": "removeLabel",
+    "parameters": [
+      "emailIds",
+      "labelId"
+    ]
+  },
+  {
+    "name": "moveToCategory",
+    "parameters": [
+      "emailIds",
+      "category"
+    ]
+  },
+  {
+    "name": "sendEmail",
+    "parameters": [
+      "to",
+      "cc",
+      "bcc",
+      "subject",
+      "body"
+    ]
+  },
+  {
+    "name": "saveDraft",
+    "parameters": [
+      "to",
+      "cc",
+      "bcc",
+      "subject",
+      "body"
+    ]
+  },
+  {
+    "name": "createLabel",
+    "parameters": [
+      "name",
+      "color = null",
+      "parentId = null"
+    ]
+  },
+  {
+    "name": "updateLabel",
+    "parameters": [
+      "labelId",
+      "updates"
+    ]
+  },
+  {
+    "name": "deleteLabel",
+    "parameters": [
+      "labelId"
+    ]
+  },
+  {
+    "name": "createFilter",
+    "parameters": [
+      "criteria",
+      "actions"
+    ]
+  },
+  {
+    "name": "updateFilter",
+    "parameters": [
+      "filterId",
+      "criteria",
+      "actions"
+    ]
+  },
+  {
+    "name": "deleteFilter",
+    "parameters": [
+      "filterId"
+    ]
+  },
+  {
+    "name": "updateSetting",
+    "parameters": [
+      "key",
+      "value"
+    ]
+  },
+  {
+    "name": "updateSettings",
+    "parameters": [
+      "updates"
+    ]
+  },
+  {
+    "name": "blockSender",
+    "parameters": [
+      "email"
+    ]
+  },
+  {
+    "name": "unblockSender",
+    "parameters": [
+      "email"
+    ]
+  }
+]

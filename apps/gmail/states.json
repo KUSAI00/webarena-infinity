@@ -1,0 +1,6273 @@
+[
+  {
+    "_seedVersion": 1,
+    "emails": [
+      {
+        "id": 1,
+        "threadId": "thread_1",
+        "from": {
+          "name": "Sarah Chen",
+          "email": "sarah.chen@techcorp.io"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Q1 Product Roadmap Review",
+        "snippet": "Hi Alex, I've attached the updated Q1 product roadmap for your review. Please take a look before our meeting on Thursday.",
+        "body": "Hi Alex, I've attached the updated Q1 product roadmap for your review. Please take a look before our meeting on Thursday.",
+        "date": "2026-02-24T09:15:00Z",
+        "isRead": false,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": true,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_1",
+          "label_9"
+        ],
+        "category": "primary",
+        "hasAttachments": true,
+        "attachments": [
+          {
+            "name": "Q1_Roadmap_v3.pdf",
+            "size": "2.4 MB"
+          }
+        ],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 2,
+        "threadId": "thread_2",
+        "from": {
+          "name": "Priya Sharma",
+          "email": "priya.sharma@cloudnine.dev"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Re: API Integration Issue",
+        "snippet": "I found the root cause. The timeout was set to 30s but the new endpoint needs at least 45s. I'll push a fix today.",
+        "body": "I found the root cause. The timeout was set to 30s but the new endpoint needs at least 45s. I'll push a fix today.",
+        "date": "2026-02-24T08:42:00Z",
+        "isRead": false,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": true,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_1",
+          "label_9"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 3,
+        "threadId": "thread_2",
+        "from": {
+          "name": "Alex Johnson",
+          "email": "alex.johnson@gmail.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Re: API Integration Issue",
+        "snippet": "Thanks Priya, that makes sense. Can you also add retry logic while you're at it?",
+        "body": "Thanks Priya, that makes sense. Can you also add retry logic while you're at it?",
+        "date": "2026-02-24T07:30:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "SENT",
+          "CATEGORY_PRIMARY",
+          "label_1"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": true,
+        "isMuted": false
+      },
+      {
+        "id": 4,
+        "threadId": "thread_2",
+        "from": {
+          "name": "Priya Sharma",
+          "email": "priya.sharma@cloudnine.dev"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "API Integration Issue",
+        "snippet": "Hey Alex, we're seeing intermittent failures on the payment gateway API. Getting 504 errors about 15% of the time.",
+        "body": "Hey Alex, we're seeing intermittent failures on the payment gateway API. Getting 504 errors about 15% of the time.",
+        "date": "2026-02-23T16:20:00Z",
+        "isRead": true,
+        "isStarred": true,
+        "starType": "yellow-star",
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_1",
+          "label_9"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 5,
+        "threadId": "thread_3",
+        "from": {
+          "name": "David Kim",
+          "email": "david.kim@financeplus.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Monthly Financial Report - January 2026",
+        "snippet": "Please find attached the January financial summary. Revenue was up 12% MoM, with notable growth in enterprise segment.",
+        "body": "Please find attached the January financial summary. Revenue was up 12% MoM, with notable growth in enterprise segment.",
+        "date": "2026-02-23T14:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": true,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_3",
+          "label_15"
+        ],
+        "category": "primary",
+        "hasAttachments": true,
+        "attachments": [
+          {
+            "name": "Jan2026_Financial_Report.xlsx",
+            "size": "1.8 MB"
+          },
+          {
+            "name": "Revenue_Breakdown.pdf",
+            "size": "890 KB"
+          }
+        ],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 6,
+        "threadId": "thread_4",
+        "from": {
+          "name": "Marcus Williams",
+          "email": "marcus.w@designhub.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Design System Update v4.2",
+        "snippet": "The new component library is ready for review. Key changes: updated color tokens, new navigation patterns, and improved responsive breakpoints.",
+        "body": "The new component library is ready for review. Key changes: updated color tokens, new navigation patterns, and improved responsive breakpoints.",
+        "date": "2026-02-23T11:30:00Z",
+        "isRead": false,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_1"
+        ],
+        "category": "primary",
+        "hasAttachments": true,
+        "attachments": [
+          {
+            "name": "DesignSystem_v4.2.fig",
+            "size": "15.3 MB"
+          }
+        ],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 7,
+        "threadId": "thread_5",
+        "from": {
+          "name": "Emily Rodriguez",
+          "email": "emily.r@startupventures.co"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Partnership Opportunity - Series B Company",
+        "snippet": "Alex, I'd like to introduce you to a Series B company in the AI space. They're looking for integration partners and I think there's a great fit.",
+        "body": "Alex, I'd like to introduce you to a Series B company in the AI space. They're looking for integration partners and I think there's a great fit.",
+        "date": "2026-02-23T09:00:00Z",
+        "isRead": true,
+        "isStarred": true,
+        "starType": "yellow-star",
+        "isImportant": true,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_1",
+          "label_11",
+          "label_17"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 8,
+        "threadId": "thread_6",
+        "from": {
+          "name": "Kevin Zhao",
+          "email": "kevin.zhao@quantumlab.tech"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Research Paper: Quantum Error Correction",
+        "snippet": "Our team just published a new paper on quantum error correction codes. Thought you might find it interesting given our conversation last week.",
+        "body": "Our team just published a new paper on quantum error correction codes. Thought you might find it interesting given our conversation last week.",
+        "date": "2026-02-22T17:45:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_8",
+          "label_19"
+        ],
+        "category": "primary",
+        "hasAttachments": true,
+        "attachments": [
+          {
+            "name": "QEC_Paper_2026.pdf",
+            "size": "3.1 MB"
+          }
+        ],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 9,
+        "threadId": "thread_7",
+        "from": {
+          "name": "Nate Patel",
+          "email": "nate.patel@devops.tools"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "CI/CD Pipeline Migration Plan",
+        "snippet": "Here's the migration plan for moving our CI/CD from Jenkins to GitHub Actions. Estimated 3 weeks for full cutover.",
+        "body": "Here's the migration plan for moving our CI/CD from Jenkins to GitHub Actions. Estimated 3 weeks for full cutover.",
+        "date": "2026-02-22T15:20:00Z",
+        "isRead": false,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_1",
+          "label_9",
+          "label_17"
+        ],
+        "category": "primary",
+        "hasAttachments": true,
+        "attachments": [
+          {
+            "name": "Migration_Plan.pdf",
+            "size": "1.2 MB"
+          }
+        ],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 10,
+        "threadId": "thread_8",
+        "from": {
+          "name": "Maya Patel",
+          "email": "maya.patel@techcorp.io"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Team Standup Notes - Feb 22",
+        "snippet": "Quick summary from today's standup: Backend team finishing auth refactor, Frontend starting dashboard redesign, QA blocked on staging env.",
+        "body": "Quick summary from today's standup: Backend team finishing auth refactor, Frontend starting dashboard redesign, QA blocked on staging env.",
+        "date": "2026-02-22T10:30:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_1",
+          "label_10"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 11,
+        "threadId": "thread_9",
+        "from": {
+          "name": "James O'Brien",
+          "email": "james.obrien@lawfirm.legal"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Contract Review: Vendor Agreement",
+        "snippet": "Alex, I've reviewed the vendor agreement. A few clauses need attention - see my redlined version attached. Let's discuss by end of week.",
+        "body": "Alex, I've reviewed the vendor agreement. A few clauses need attention - see my redlined version attached. Let's discuss by end of week.",
+        "date": "2026-02-21T16:00:00Z",
+        "isRead": true,
+        "isStarred": true,
+        "starType": "red-star",
+        "isImportant": true,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_1",
+          "label_11",
+          "label_17"
+        ],
+        "category": "primary",
+        "hasAttachments": true,
+        "attachments": [
+          {
+            "name": "Vendor_Agreement_Redlined.docx",
+            "size": "456 KB"
+          }
+        ],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 12,
+        "threadId": "thread_10",
+        "from": {
+          "name": "Ana Gutierrez",
+          "email": "ana.g@globalhealth.org"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Volunteer Event: Spring Health Fair",
+        "snippet": "We're organizing a spring health fair on March 15th. Would you be interested in volunteering? We need help with registration and logistics.",
+        "body": "We're organizing a spring health fair on March 15th. Would you be interested in volunteering? We need help with registration and logistics.",
+        "date": "2026-02-21T12:15:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_2"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 13,
+        "threadId": "thread_11",
+        "from": {
+          "name": "Ryan Cooper",
+          "email": "ryan.cooper@saasplatform.io"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Re: Platform Performance Issues",
+        "snippet": "Good news - we identified the bottleneck. It was a missing database index on the analytics table. Response times are back to normal.",
+        "body": "Good news - we identified the bottleneck. It was a missing database index on the analytics table. Response times are back to normal.",
+        "date": "2026-02-21T09:45:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_1",
+          "label_9"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 14,
+        "threadId": "thread_12",
+        "from": {
+          "name": "Sophie Laurent",
+          "email": "sophie.l@eurodesign.fr"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Bonjour! Conference Speaker Invitation",
+        "snippet": "We'd love to have you speak at EuroDesign Summit 2026 in Paris. The theme is \"AI-Driven Design Systems.\" Travel and accommodation covered.",
+        "body": "We'd love to have you speak at EuroDesign Summit 2026 in Paris. The theme is \"AI-Driven Design Systems.\" Travel and accommodation covered.",
+        "date": "2026-02-20T14:30:00Z",
+        "isRead": false,
+        "isStarred": true,
+        "starType": "blue-star",
+        "isImportant": true,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_4",
+          "label_17"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 15,
+        "threadId": "thread_13",
+        "from": {
+          "name": "Tom Bradley",
+          "email": "tom.bradley@realtyhome.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Property Listing: 45 Oak Avenue",
+        "snippet": "New listing matching your criteria - 3BR/2BA, 1,800 sqft, updated kitchen, large backyard. Open house this Saturday 1-4pm.",
+        "body": "New listing matching your criteria - 3BR/2BA, 1,800 sqft, updated kitchen, large backyard. Open house this Saturday 1-4pm.",
+        "date": "2026-02-20T11:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_2"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 16,
+        "threadId": "thread_14",
+        "from": {
+          "name": "Michelle Park",
+          "email": "michelle.park@mediaco.tv"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Interview Request: Tech Innovation Panel",
+        "snippet": "Hi Alex, we're producing a segment on tech innovation in 2026. Would you be available for a 15-minute interview next week?",
+        "body": "Hi Alex, we're producing a segment on tech innovation in 2026. Would you be available for a 15-minute interview next week?",
+        "date": "2026-02-20T08:20:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_18"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 17,
+        "threadId": "thread_15",
+        "from": {
+          "name": "Daniel Thompson",
+          "email": "daniel.t@architectsllp.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Office Renovation Plans",
+        "snippet": "Attached are the revised floor plans for the office renovation. The open workspace area has been expanded per your feedback.",
+        "body": "Attached are the revised floor plans for the office renovation. The open workspace area has been expanded per your feedback.",
+        "date": "2026-02-19T16:45:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_1"
+        ],
+        "category": "primary",
+        "hasAttachments": true,
+        "attachments": [
+          {
+            "name": "Office_FloorPlan_v2.pdf",
+            "size": "5.6 MB"
+          }
+        ],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 18,
+        "threadId": "thread_16",
+        "from": {
+          "name": "Sarah Chen",
+          "email": "sarah.chen@techcorp.io"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [
+          {
+            "name": "Maya Patel",
+            "email": "maya.patel@techcorp.io"
+          },
+          {
+            "name": "Priya Sharma",
+            "email": "priya.sharma@cloudnine.dev"
+          }
+        ],
+        "bcc": [],
+        "subject": "Quarterly Team Dinner",
+        "snippet": "Hey everyone! Let's plan our Q1 team dinner. I'm thinking March 7th at Zafferano. Please reply with your availability.",
+        "body": "Hey everyone! Let's plan our Q1 team dinner. I'm thinking March 7th at Zafferano. Please reply with your availability.",
+        "date": "2026-02-19T13:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_1",
+          "label_10"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 19,
+        "threadId": "thread_17",
+        "from": {
+          "name": "Carlos Mendez",
+          "email": "carlos.m@logisticspro.net"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Shipping Update: Order #LP-2026-8834",
+        "snippet": "Your order has been shipped via FedEx Express. Tracking: FX9283746510. Estimated delivery: Feb 21.",
+        "body": "Your order has been shipped via FedEx Express. Tracking: FX9283746510. Estimated delivery: Feb 21.",
+        "date": "2026-02-19T10:30:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_UPDATES",
+          "label_5"
+        ],
+        "category": "updates",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 20,
+        "threadId": "thread_18",
+        "from": {
+          "name": "Jennifer Wu",
+          "email": "jennifer.wu@biomedresearch.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Re: Collaboration Proposal",
+        "snippet": "Alex, this sounds promising. Let's set up a call with our research team. How does Thursday at 2pm PST work for you?",
+        "body": "Alex, this sounds promising. Let's set up a call with our research team. How does Thursday at 2pm PST work for you?",
+        "date": "2026-02-18T15:00:00Z",
+        "isRead": false,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": true,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_1",
+          "label_18"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 21,
+        "threadId": "thread_19",
+        "from": {
+          "name": "Robert Singh",
+          "email": "robert.singh@university.edu"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Guest Lecture Invitation - CS 401",
+        "snippet": "The department would be honored if you could give a guest lecture on distributed systems. We have an opening on March 20th.",
+        "body": "The department would be honored if you could give a guest lecture on distributed systems. We have an opening on March 20th.",
+        "date": "2026-02-18T11:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_8"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 22,
+        "threadId": "thread_20",
+        "from": {
+          "name": "Rachel Foster",
+          "email": "rachel.foster@nonprofitaid.org"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Donation Receipt - Tax Year 2025",
+        "snippet": "Thank you for your generous contribution of $500 to NonprofitAid. Attached is your tax receipt for the 2025 fiscal year.",
+        "body": "Thank you for your generous contribution of $500 to NonprofitAid. Attached is your tax receipt for the 2025 fiscal year.",
+        "date": "2026-02-17T09:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_3",
+          "label_5"
+        ],
+        "category": "primary",
+        "hasAttachments": true,
+        "attachments": [
+          {
+            "name": "Donation_Receipt_2025.pdf",
+            "size": "120 KB"
+          }
+        ],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 23,
+        "threadId": "thread_21",
+        "from": {
+          "name": "Omar Al-Rashid",
+          "email": "omar.ar@consulting.group"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Strategy Workshop Follow-up",
+        "snippet": "Great workshop yesterday. Attached are the whiteboard photos and action items. Please review your assigned items by Friday.",
+        "body": "Great workshop yesterday. Attached are the whiteboard photos and action items. Please review your assigned items by Friday.",
+        "date": "2026-02-17T07:30:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_1",
+          "label_10"
+        ],
+        "category": "primary",
+        "hasAttachments": true,
+        "attachments": [
+          {
+            "name": "Workshop_Notes.pdf",
+            "size": "2.1 MB"
+          },
+          {
+            "name": "Action_Items.xlsx",
+            "size": "45 KB"
+          }
+        ],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 24,
+        "threadId": "thread_22",
+        "from": {
+          "name": "Hannah Brooks",
+          "email": "hannah.b@fitnessfirst.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Your Workout Plan for March",
+        "snippet": "Hi Alex! I've customized your workout plan for March based on your progress. Let me know if you want any adjustments.",
+        "body": "Hi Alex! I've customized your workout plan for March based on your progress. Let me know if you want any adjustments.",
+        "date": "2026-02-16T14:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_7",
+          "label_2"
+        ],
+        "category": "primary",
+        "hasAttachments": true,
+        "attachments": [
+          {
+            "name": "March_Workout_Plan.pdf",
+            "size": "340 KB"
+          }
+        ],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 25,
+        "threadId": "thread_23",
+        "from": {
+          "name": "Aisha Mohammed",
+          "email": "aisha.m@edtech.academy"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Course Enrollment Confirmation",
+        "snippet": "You're enrolled in \"Advanced Machine Learning\" starting March 3rd. Your first module materials are attached.",
+        "body": "You're enrolled in \"Advanced Machine Learning\" starting March 3rd. Your first module materials are attached.",
+        "date": "2026-02-15T16:30:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_UPDATES",
+          "label_8"
+        ],
+        "category": "updates",
+        "hasAttachments": true,
+        "attachments": [
+          {
+            "name": "ML_Module1.pdf",
+            "size": "4.2 MB"
+          }
+        ],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 26,
+        "threadId": "thread_24",
+        "from": {
+          "name": "Lisa Nakamura",
+          "email": "lisa.n@creativeagency.co"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Brand Refresh Concepts",
+        "snippet": "Here are three brand refresh concepts for review. Each explores a different direction. Let me know your thoughts.",
+        "body": "Here are three brand refresh concepts for review. Each explores a different direction. Let me know your thoughts.",
+        "date": "2026-02-15T11:00:00Z",
+        "isRead": false,
+        "isStarred": true,
+        "starType": "yellow-star",
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_1",
+          "label_11"
+        ],
+        "category": "primary",
+        "hasAttachments": true,
+        "attachments": [
+          {
+            "name": "Brand_Concepts.pdf",
+            "size": "8.7 MB"
+          }
+        ],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 27,
+        "threadId": "thread_25",
+        "from": {
+          "name": "Chris Evans",
+          "email": "chris.evans@sportsnews.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Sunday Game Tickets Available",
+        "snippet": "Hey Alex, my friend can't make it to the game this Sunday. Want his ticket? Section 108, Row 12. Face value $85.",
+        "body": "Hey Alex, my friend can't make it to the game this Sunday. Want his ticket? Section 108, Row 12. Face value $85.",
+        "date": "2026-02-14T20:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_2",
+          "label_14"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 28,
+        "threadId": "thread_26",
+        "from": {
+          "name": "David Kim",
+          "email": "david.kim@financeplus.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Tax Season Reminder: Documents Needed",
+        "snippet": "Friendly reminder: we need your W-2 and 1099 forms by March 1st to prepare your 2025 tax return on time.",
+        "body": "Friendly reminder: we need your W-2 and 1099 forms by March 1st to prepare your 2025 tax return on time.",
+        "date": "2026-02-14T10:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": true,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_3",
+          "label_17"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 29,
+        "threadId": "thread_27",
+        "from": {
+          "name": "Priya Sharma",
+          "email": "priya.sharma@cloudnine.dev"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Sprint Retro Action Items",
+        "snippet": "From our retro: 1) Improve code review turnaround, 2) Set up automated E2E tests, 3) Reduce meeting overhead. Owners assigned.",
+        "body": "From our retro: 1) Improve code review turnaround, 2) Set up automated E2E tests, 3) Reduce meeting overhead. Owners assigned.",
+        "date": "2026-02-13T17:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_1",
+          "label_9"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 30,
+        "threadId": "thread_28",
+        "from": {
+          "name": "Emily Rodriguez",
+          "email": "emily.r@startupventures.co"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "VC Meetup Next Thursday",
+        "snippet": "There's a VC networking event at The Grand Hotel on Feb 20th, 6-9pm. Great opportunity to meet Series A/B investors. Want to go?",
+        "body": "There's a VC networking event at The Grand Hotel on Feb 20th, 6-9pm. Great opportunity to meet Series A/B investors. Want to go?",
+        "date": "2026-02-13T09:30:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_2"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 31,
+        "threadId": "thread_31",
+        "from": {
+          "name": "LinkedIn",
+          "email": "notifications@linkedin.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Sarah Chen endorsed you for Cloud Architecture",
+        "snippet": "Sarah Chen has endorsed you for Cloud Architecture. You now have 47 endorsements for this skill.",
+        "body": "Sarah Chen has endorsed you for Cloud Architecture. You now have 47 endorsements for this skill.",
+        "date": "2026-02-24T07:00:00Z",
+        "isRead": false,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_SOCIAL"
+        ],
+        "category": "social",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 32,
+        "threadId": "thread_32",
+        "from": {
+          "name": "Twitter",
+          "email": "notify@twitter.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Your tweet got 250 likes",
+        "snippet": "Your tweet about microservices architecture is trending. 250 likes, 89 retweets, 34 replies.",
+        "body": "Your tweet about microservices architecture is trending. 250 likes, 89 retweets, 34 replies.",
+        "date": "2026-02-23T19:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_SOCIAL"
+        ],
+        "category": "social",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 33,
+        "threadId": "thread_33",
+        "from": {
+          "name": "GitHub",
+          "email": "notifications@github.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "[techcorp/api-gateway] PR #847 merged",
+        "snippet": "Pull request \"feat: add rate limiting middleware\" has been merged into main by priya-sharma.",
+        "body": "Pull request \"feat: add rate limiting middleware\" has been merged into main by priya-sharma.",
+        "date": "2026-02-23T15:30:00Z",
+        "isRead": false,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_SOCIAL",
+          "label_1"
+        ],
+        "category": "social",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 34,
+        "threadId": "thread_34",
+        "from": {
+          "name": "Slack",
+          "email": "feedback@slack.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Weekly Activity Summary",
+        "snippet": "You sent 142 messages last week across 8 channels. Your most active channel was #engineering.",
+        "body": "You sent 142 messages last week across 8 channels. Your most active channel was #engineering.",
+        "date": "2026-02-23T06:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_SOCIAL"
+        ],
+        "category": "social",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 35,
+        "threadId": "thread_35",
+        "from": {
+          "name": "Facebook",
+          "email": "notification@facebookmail.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Marcus Williams posted in Bay Area Tech",
+        "snippet": "Marcus shared: \"Excited to announce our new design system is now open source! Check it out at...\"",
+        "body": "Marcus shared: \"Excited to announce our new design system is now open source! Check it out at...\"",
+        "date": "2026-02-22T20:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_SOCIAL"
+        ],
+        "category": "social",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 36,
+        "threadId": "thread_36",
+        "from": {
+          "name": "LinkedIn",
+          "email": "notifications@linkedin.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "15 people viewed your profile this week",
+        "snippet": "Your profile views are up 30% from last week. Top viewers are from companies like Google, Microsoft, and Stripe.",
+        "body": "Your profile views are up 30% from last week. Top viewers are from companies like Google, Microsoft, and Stripe.",
+        "date": "2026-02-22T08:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_SOCIAL"
+        ],
+        "category": "social",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 37,
+        "threadId": "thread_37",
+        "from": {
+          "name": "GitHub",
+          "email": "notifications@github.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "[cloudnine/auth-service] Issue #312 assigned to you",
+        "snippet": "Issue \"Implement OAuth2 PKCE flow\" has been assigned to you by nate-patel.",
+        "body": "Issue \"Implement OAuth2 PKCE flow\" has been assigned to you by nate-patel.",
+        "date": "2026-02-21T14:20:00Z",
+        "isRead": false,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_SOCIAL",
+          "label_1"
+        ],
+        "category": "social",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 38,
+        "threadId": "thread_38",
+        "from": {
+          "name": "Instagram",
+          "email": "no-reply@mail.instagram.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "You have new followers",
+        "snippet": "5 new people followed you this week, including @techconference2026 and @designweekly.",
+        "body": "5 new people followed you this week, including @techconference2026 and @designweekly.",
+        "date": "2026-02-21T07:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_SOCIAL"
+        ],
+        "category": "social",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 39,
+        "threadId": "thread_39",
+        "from": {
+          "name": "Meetup",
+          "email": "info@meetup.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "New event: Bay Area JavaScript Meetup",
+        "snippet": "Monthly JS meetup on Feb 27th at Google SF. Topic: \"Server Components in Production.\" RSVP now.",
+        "body": "Monthly JS meetup on Feb 27th at Google SF. Topic: \"Server Components in Production.\" RSVP now.",
+        "date": "2026-02-20T16:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_SOCIAL",
+          "label_8"
+        ],
+        "category": "social",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 40,
+        "threadId": "thread_40",
+        "from": {
+          "name": "Reddit",
+          "email": "noreply@reddit.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Trending in r/programming",
+        "snippet": "Your comment on \"Why Rust is eating the world\" received 500+ upvotes.",
+        "body": "Your comment on \"Why Rust is eating the world\" received 500+ upvotes.",
+        "date": "2026-02-20T12:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_SOCIAL"
+        ],
+        "category": "social",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 41,
+        "threadId": "thread_41",
+        "from": {
+          "name": "Discord",
+          "email": "noreply@discord.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "New messages in Tech Community",
+        "snippet": "You have 23 unread messages in #general and 8 in #help-wanted.",
+        "body": "You have 23 unread messages in #general and 8 in #help-wanted.",
+        "date": "2026-02-19T21:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_SOCIAL"
+        ],
+        "category": "social",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 42,
+        "threadId": "thread_42",
+        "from": {
+          "name": "LinkedIn",
+          "email": "notifications@linkedin.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Kevin Zhao shared a post",
+        "snippet": "Kevin shared: \"Our quantum error correction paper just hit 1000 citations! Humbled by the response from the research community.\"",
+        "body": "Kevin shared: \"Our quantum error correction paper just hit 1000 citations! Humbled by the response from the research community.\"",
+        "date": "2026-02-18T10:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_SOCIAL"
+        ],
+        "category": "social",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 43,
+        "threadId": "thread_43",
+        "from": {
+          "name": "GitHub",
+          "email": "notifications@github.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Dependabot: 3 security advisories",
+        "snippet": "New security advisories for lodash (high), express (medium), and jsonwebtoken (critical).",
+        "body": "New security advisories for lodash (high), express (medium), and jsonwebtoken (critical).",
+        "date": "2026-02-17T09:00:00Z",
+        "isRead": false,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": true,
+        "labels": [
+          "INBOX",
+          "CATEGORY_SOCIAL",
+          "label_1",
+          "label_17"
+        ],
+        "category": "social",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 44,
+        "threadId": "thread_44",
+        "from": {
+          "name": "Amazon",
+          "email": "store-news@amazon.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Your recommendations: Tech deals of the week",
+        "snippet": "Based on your browsing: Sony WH-1000XM6 at $299 (20% off), MacBook Pro sleeve at $39, USB-C hub bundle at $45.",
+        "body": "Based on your browsing: Sony WH-1000XM6 at $299 (20% off), MacBook Pro sleeve at $39, USB-C hub bundle at $45.",
+        "date": "2026-02-24T06:00:00Z",
+        "isRead": false,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PROMOTIONS"
+        ],
+        "category": "promotions",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 45,
+        "threadId": "thread_45",
+        "from": {
+          "name": "Coursera",
+          "email": "no-reply@coursera.org"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Last chance: 40% off Professional Certificates",
+        "snippet": "Upgrade your skills with Google, Meta, and IBM professional certificates. Sale ends February 28th.",
+        "body": "Upgrade your skills with Google, Meta, and IBM professional certificates. Sale ends February 28th.",
+        "date": "2026-02-23T10:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PROMOTIONS",
+          "label_8"
+        ],
+        "category": "promotions",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 46,
+        "threadId": "thread_46",
+        "from": {
+          "name": "Figma",
+          "email": "newsletter@figma.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Config 2026: Early bird tickets now available",
+        "snippet": "Join 10,000+ designers at Config 2026 in San Francisco. Early bird pricing: $499 (save $200).",
+        "body": "Join 10,000+ designers at Config 2026 in San Francisco. Early bird pricing: $499 (save $200).",
+        "date": "2026-02-22T12:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PROMOTIONS"
+        ],
+        "category": "promotions",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 47,
+        "threadId": "thread_47",
+        "from": {
+          "name": "JetBrains",
+          "email": "news@jetbrains.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "IntelliJ IDEA 2026.1 is here!",
+        "snippet": "AI-powered code completion, improved Kubernetes support, and 40% faster indexing. Upgrade today.",
+        "body": "AI-powered code completion, improved Kubernetes support, and 40% faster indexing. Upgrade today.",
+        "date": "2026-02-21T08:00:00Z",
+        "isRead": false,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PROMOTIONS"
+        ],
+        "category": "promotions",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 48,
+        "threadId": "thread_48",
+        "from": {
+          "name": "Uniqlo",
+          "email": "newsletter@uniqlo.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Spring Collection: New arrivals",
+        "snippet": "Discover lightweight layers perfect for spring. Free shipping on orders $75+.",
+        "body": "Discover lightweight layers perfect for spring. Free shipping on orders $75+.",
+        "date": "2026-02-20T07:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PROMOTIONS"
+        ],
+        "category": "promotions",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 49,
+        "threadId": "thread_49",
+        "from": {
+          "name": "United Airlines",
+          "email": "deals@united.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Flash Sale: SFO to Paris from $489",
+        "snippet": "Limited time fares to Europe. San Francisco to Paris from $489, London from $399, Barcelona from $459.",
+        "body": "Limited time fares to Europe. San Francisco to Paris from $489, London from $399, Barcelona from $459.",
+        "date": "2026-02-19T09:00:00Z",
+        "isRead": true,
+        "isStarred": true,
+        "starType": "yellow-star",
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PROMOTIONS",
+          "label_4"
+        ],
+        "category": "promotions",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 50,
+        "threadId": "thread_50",
+        "from": {
+          "name": "Apple",
+          "email": "news@apple.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Introducing iPhone 17 Pro",
+        "snippet": "The most powerful iPhone ever. A18 Pro chip, 48MP camera system, all-day battery. Pre-order now.",
+        "body": "The most powerful iPhone ever. A18 Pro chip, 48MP camera system, all-day battery. Pre-order now.",
+        "date": "2026-02-18T08:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PROMOTIONS"
+        ],
+        "category": "promotions",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 51,
+        "threadId": "thread_51",
+        "from": {
+          "name": "Audible",
+          "email": "recommendations@audible.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Your next great listen: AI Superpowers",
+        "snippet": "Based on your library: \"AI Superpowers\" by Kai-Fu Lee. Free with your membership.",
+        "body": "Based on your library: \"AI Superpowers\" by Kai-Fu Lee. Free with your membership.",
+        "date": "2026-02-17T10:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PROMOTIONS"
+        ],
+        "category": "promotions",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 52,
+        "threadId": "thread_52",
+        "from": {
+          "name": "Nike",
+          "email": "promo@nike.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Members Week: 25% off everything",
+        "snippet": "Exclusive for Nike Members. Use code MEMBER25 at checkout. Valid through February 28.",
+        "body": "Exclusive for Nike Members. Use code MEMBER25 at checkout. Valid through February 28.",
+        "date": "2026-02-16T06:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PROMOTIONS"
+        ],
+        "category": "promotions",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 53,
+        "threadId": "thread_53",
+        "from": {
+          "name": "Spotify",
+          "email": "no-reply@spotify.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Your 2026 music journey starts here",
+        "snippet": "We curated playlists based on your taste. Check out your Discover Weekly and Release Radar.",
+        "body": "We curated playlists based on your taste. Check out your Discover Weekly and Release Radar.",
+        "date": "2026-02-15T07:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PROMOTIONS"
+        ],
+        "category": "promotions",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 54,
+        "threadId": "thread_54",
+        "from": {
+          "name": "Airbnb",
+          "email": "marketing@airbnb.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Dream destinations for spring",
+        "snippet": "Trending spots for March: Kyoto cherry blossoms, Amalfi Coast, Iceland Northern Lights. Book now.",
+        "body": "Trending spots for March: Kyoto cherry blossoms, Amalfi Coast, Iceland Northern Lights. Book now.",
+        "date": "2026-02-14T12:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PROMOTIONS",
+          "label_4"
+        ],
+        "category": "promotions",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 55,
+        "threadId": "thread_55",
+        "from": {
+          "name": "REI",
+          "email": "promotions@rei.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Garage Sale: Up to 50% off",
+        "snippet": "Annual Garage Sale starts this weekend. Deals on hiking gear, camping equipment, and outdoor apparel.",
+        "body": "Annual Garage Sale starts this weekend. Deals on hiking gear, camping equipment, and outdoor apparel.",
+        "date": "2026-02-13T06:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PROMOTIONS"
+        ],
+        "category": "promotions",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 56,
+        "threadId": "thread_56",
+        "from": {
+          "name": "Google",
+          "email": "no-reply@accounts.google.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Security alert: New sign-in from Chrome on Windows",
+        "snippet": "We noticed a new sign-in to your Google Account from Chrome on Windows. If this was you, you can disregard this email.",
+        "body": "We noticed a new sign-in to your Google Account from Chrome on Windows. If this was you, you can disregard this email.",
+        "date": "2026-02-24T04:30:00Z",
+        "isRead": false,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": true,
+        "labels": [
+          "INBOX",
+          "CATEGORY_UPDATES"
+        ],
+        "category": "updates",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 57,
+        "threadId": "thread_57",
+        "from": {
+          "name": "Chase Bank",
+          "email": "no-reply@chase.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Your January statement is ready",
+        "snippet": "Your Chase Sapphire Reserve statement for January 2026 is now available. Total balance: $3,247.82.",
+        "body": "Your Chase Sapphire Reserve statement for January 2026 is now available. Total balance: $3,247.82.",
+        "date": "2026-02-23T05:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_UPDATES",
+          "label_3",
+          "label_16"
+        ],
+        "category": "updates",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 58,
+        "threadId": "thread_58",
+        "from": {
+          "name": "Vercel",
+          "email": "notifications@vercel.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Deployment successful: production",
+        "snippet": "Project techcorp-dashboard deployed to production. Build time: 42s. URL: https://dashboard.techcorp.io",
+        "body": "Project techcorp-dashboard deployed to production. Build time: 42s. URL: https://dashboard.techcorp.io",
+        "date": "2026-02-23T02:15:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_UPDATES",
+          "label_1"
+        ],
+        "category": "updates",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 59,
+        "threadId": "thread_59",
+        "from": {
+          "name": "Google Calendar",
+          "email": "calendar-notification@google.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Reminder: Team Standup in 30 minutes",
+        "snippet": "Team Standup · Monday Feb 24, 2026 10:00 AM. Google Meet link: meet.google.com/abc-defg-hij",
+        "body": "Team Standup · Monday Feb 24, 2026 10:00 AM. Google Meet link: meet.google.com/abc-defg-hij",
+        "date": "2026-02-24T09:30:00Z",
+        "isRead": false,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_UPDATES",
+          "label_1",
+          "label_10"
+        ],
+        "category": "updates",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 60,
+        "threadId": "thread_60",
+        "from": {
+          "name": "Stripe",
+          "email": "notifications@stripe.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Payment received: $4,500.00",
+        "snippet": "Payment of $4,500.00 from TechCorp Inc. has been processed. It will be deposited in 2 business days.",
+        "body": "Payment of $4,500.00 from TechCorp Inc. has been processed. It will be deposited in 2 business days.",
+        "date": "2026-02-22T16:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_UPDATES",
+          "label_3"
+        ],
+        "category": "updates",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 61,
+        "threadId": "thread_61",
+        "from": {
+          "name": "AWS",
+          "email": "no-reply@aws.amazon.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "AWS Monthly Bill: $847.23",
+        "snippet": "Your AWS bill for January 2026 is $847.23. This is 8% higher than last month due to increased EC2 usage.",
+        "body": "Your AWS bill for January 2026 is $847.23. This is 8% higher than last month due to increased EC2 usage.",
+        "date": "2026-02-22T03:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": true,
+        "labels": [
+          "INBOX",
+          "CATEGORY_UPDATES",
+          "label_3",
+          "label_15"
+        ],
+        "category": "updates",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 62,
+        "threadId": "thread_62",
+        "from": {
+          "name": "Jira",
+          "email": "jira@techcorp.atlassian.net"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "TECH-2847: Status changed to In Review",
+        "snippet": "Issue \"Implement user analytics dashboard\" was moved to In Review by Priya Sharma.",
+        "body": "Issue \"Implement user analytics dashboard\" was moved to In Review by Priya Sharma.",
+        "date": "2026-02-21T18:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_UPDATES",
+          "label_1"
+        ],
+        "category": "updates",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 63,
+        "threadId": "thread_63",
+        "from": {
+          "name": "Dropbox",
+          "email": "no-reply@dropbox.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Sarah Chen shared \"Q1 Planning Docs\" with you",
+        "snippet": "Sarah Chen shared a folder with you. Open the folder to view 12 files including presentations and spreadsheets.",
+        "body": "Sarah Chen shared a folder with you. Open the folder to view 12 files including presentations and spreadsheets.",
+        "date": "2026-02-21T10:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_UPDATES",
+          "label_1"
+        ],
+        "category": "updates",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 64,
+        "threadId": "thread_64",
+        "from": {
+          "name": "Google Photos",
+          "email": "noreply-photos@google.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Your memories from February 2025",
+        "snippet": "Take a look back at your photos from this time last year. 23 photos and 2 videos.",
+        "body": "Take a look back at your photos from this time last year. 23 photos and 2 videos.",
+        "date": "2026-02-20T08:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_UPDATES",
+          "label_2"
+        ],
+        "category": "updates",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 65,
+        "threadId": "thread_65",
+        "from": {
+          "name": "DocuSign",
+          "email": "dse@docusign.net"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Please sign: NDA - TechPartners Inc.",
+        "snippet": "James O'Brien sent you a document to sign. \"Non-Disclosure Agreement - TechPartners Inc.\" Please review and sign by Feb 25.",
+        "body": "James O'Brien sent you a document to sign. \"Non-Disclosure Agreement - TechPartners Inc.\" Please review and sign by Feb 25.",
+        "date": "2026-02-19T14:00:00Z",
+        "isRead": false,
+        "isStarred": true,
+        "starType": "yellow-star",
+        "isImportant": true,
+        "labels": [
+          "INBOX",
+          "CATEGORY_UPDATES",
+          "label_1",
+          "label_17"
+        ],
+        "category": "updates",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 66,
+        "threadId": "thread_66",
+        "from": {
+          "name": "Notion",
+          "email": "notifications@makenotion.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Weekly digest: 8 pages updated",
+        "snippet": "This week in your workspace: 8 pages updated, 3 new pages created, 2 comments added.",
+        "body": "This week in your workspace: 8 pages updated, 3 new pages created, 2 comments added.",
+        "date": "2026-02-19T07:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_UPDATES",
+          "label_1"
+        ],
+        "category": "updates",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 67,
+        "threadId": "thread_67",
+        "from": {
+          "name": "FedEx",
+          "email": "tracking@fedex.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Your package has been delivered",
+        "snippet": "Package delivered to front door at 2:34 PM. Tracking #: FX7294610583. Signed by: AJOHNSON.",
+        "body": "Package delivered to front door at 2:34 PM. Tracking #: FX7294610583. Signed by: AJOHNSON.",
+        "date": "2026-02-18T14:34:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_UPDATES",
+          "label_5"
+        ],
+        "category": "updates",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 68,
+        "threadId": "thread_68",
+        "from": {
+          "name": "Datadog",
+          "email": "alerts@datadog.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Alert: High CPU usage on prod-api-3",
+        "snippet": "CPU usage on prod-api-3 exceeded 90% for 5 minutes. Current: 92%. Threshold: 85%.",
+        "body": "CPU usage on prod-api-3 exceeded 90% for 5 minutes. Current: 92%. Threshold: 85%.",
+        "date": "2026-02-18T03:45:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": true,
+        "labels": [
+          "INBOX",
+          "CATEGORY_UPDATES",
+          "label_1",
+          "label_17"
+        ],
+        "category": "updates",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 69,
+        "threadId": "thread_69",
+        "from": {
+          "name": "Google",
+          "email": "googleplay-noreply@google.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Your Google Play order receipt",
+        "snippet": "Order #GPA.3394-0721-5892. YouTube Premium (Family) - $22.99/month. Next billing: Mar 18.",
+        "body": "Order #GPA.3394-0721-5892. YouTube Premium (Family) - $22.99/month. Next billing: Mar 18.",
+        "date": "2026-02-18T00:01:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_UPDATES",
+          "label_5"
+        ],
+        "category": "updates",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 70,
+        "threadId": "thread_70",
+        "from": {
+          "name": "1Password",
+          "email": "support@1password.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Your 1Password security report",
+        "snippet": "Your security score is 87/100. 3 weak passwords found, 1 reused password, 0 compromised passwords.",
+        "body": "Your security score is 87/100. 3 weak passwords found, 1 reused password, 0 compromised passwords.",
+        "date": "2026-02-16T08:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_UPDATES"
+        ],
+        "category": "updates",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 71,
+        "threadId": "thread_71",
+        "from": {
+          "name": "Stack Overflow",
+          "email": "do-not-reply@stackoverflow.email"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Your answer was accepted: \"How to optimize React re-renders\"",
+        "snippet": "Your answer on \"How to optimize React re-renders with useMemo\" was accepted. +15 reputation.",
+        "body": "Your answer on \"How to optimize React re-renders with useMemo\" was accepted. +15 reputation.",
+        "date": "2026-02-23T13:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_FORUMS",
+          "label_8"
+        ],
+        "category": "forums",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 72,
+        "threadId": "thread_72",
+        "from": {
+          "name": "Hacker News",
+          "email": "hn@ycombinator.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "HN Digest: Top stories this week",
+        "snippet": "Top stories: \"Show HN: Open-source AI coding assistant,\" \"Why we moved from microservices back to monolith.\"",
+        "body": "Top stories: \"Show HN: Open-source AI coding assistant,\" \"Why we moved from microservices back to monolith.\"",
+        "date": "2026-02-22T06:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_FORUMS",
+          "label_6"
+        ],
+        "category": "forums",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 73,
+        "threadId": "thread_73",
+        "from": {
+          "name": "Dev.to",
+          "email": "digest@dev.to"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Trending: \"Building a real-time collaboration engine\"",
+        "snippet": "Top articles this week: Real-time collaboration, Deno 3.0 deep dive, Understanding WebTransport.",
+        "body": "Top articles this week: Real-time collaboration, Deno 3.0 deep dive, Understanding WebTransport.",
+        "date": "2026-02-21T06:00:00Z",
+        "isRead": false,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_FORUMS",
+          "label_6"
+        ],
+        "category": "forums",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 74,
+        "threadId": "thread_74",
+        "from": {
+          "name": "Product Hunt",
+          "email": "hello@producthunt.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Product of the Day: CodeFlow AI",
+        "snippet": "CodeFlow AI - Your intelligent code review assistant. 1,247 upvotes. \"This is exactly what we needed!\"",
+        "body": "CodeFlow AI - Your intelligent code review assistant. 1,247 upvotes. \"This is exactly what we needed!\"",
+        "date": "2026-02-20T06:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_FORUMS"
+        ],
+        "category": "forums",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 75,
+        "threadId": "thread_75",
+        "from": {
+          "name": "Lobsters",
+          "email": "digest@lobste.rs"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Lobsters Weekly: Systems Programming",
+        "snippet": "Popular stories: \"Writing a TCP stack from scratch,\" \"Memory allocator benchmarks,\" \"New LLVM optimizations.\"",
+        "body": "Popular stories: \"Writing a TCP stack from scratch,\" \"Memory allocator benchmarks,\" \"New LLVM optimizations.\"",
+        "date": "2026-02-19T06:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_FORUMS",
+          "label_6"
+        ],
+        "category": "forums",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 76,
+        "threadId": "thread_76",
+        "from": {
+          "name": "Stack Overflow",
+          "email": "do-not-reply@stackoverflow.email"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "New answer on your question about TypeScript generics",
+        "snippet": "Someone posted an answer to \"TypeScript conditional types with nested generics.\" View the answer.",
+        "body": "Someone posted an answer to \"TypeScript conditional types with nested generics.\" View the answer.",
+        "date": "2026-02-17T11:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_FORUMS",
+          "label_8"
+        ],
+        "category": "forums",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 77,
+        "threadId": "thread_77",
+        "from": {
+          "name": "Morning Brew",
+          "email": "crew@morningbrew.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Daily Brew: Fed signals rate cuts",
+        "snippet": "Fed Chair signals possible rate cuts in Q2. Tesla hits $300/share. Apple Vision Pro sales surge 200%.",
+        "body": "Fed Chair signals possible rate cuts in Q2. Tesla hits $300/share. Apple Vision Pro sales surge 200%.",
+        "date": "2026-02-24T06:30:00Z",
+        "isRead": false,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_6"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 78,
+        "threadId": "thread_78",
+        "from": {
+          "name": "The Pragmatic Engineer",
+          "email": "gergely@pragmaticengineer.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Big Tech hiring is back - what changed?",
+        "snippet": "After 2 years of hiring freezes, FAANG companies are ramping up. Here's what's different this time.",
+        "body": "After 2 years of hiring freezes, FAANG companies are ramping up. Here's what's different this time.",
+        "date": "2026-02-22T07:00:00Z",
+        "isRead": true,
+        "isStarred": true,
+        "starType": "yellow-star",
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_6",
+          "label_19"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 79,
+        "threadId": "thread_79",
+        "from": {
+          "name": "TLDR Newsletter",
+          "email": "dan@tldrnewsletter.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "TLDR: GPT-5 benchmarks leaked",
+        "snippet": "GPT-5 benchmarks, Rust 2.0 announced, Docker alternatives, PostgreSQL 17 features.",
+        "body": "GPT-5 benchmarks, Rust 2.0 announced, Docker alternatives, PostgreSQL 17 features.",
+        "date": "2026-02-21T06:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_6"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 80,
+        "threadId": "thread_80",
+        "from": {
+          "name": "Benedict Evans",
+          "email": "newsletter@ben-evans.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "AI and the future of search",
+        "snippet": "Long-form analysis of how AI is reshaping information retrieval and what it means for Google.",
+        "body": "Long-form analysis of how AI is reshaping information retrieval and what it means for Google.",
+        "date": "2026-02-19T08:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_6",
+          "label_19"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 81,
+        "threadId": "thread_81",
+        "from": {
+          "name": "Stratechery",
+          "email": "ben@stratechery.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "The Great AI Unbundling",
+        "snippet": "How AI is disrupting SaaS businesses by enabling customers to build their own tools.",
+        "body": "How AI is disrupting SaaS businesses by enabling customers to build their own tools.",
+        "date": "2026-02-17T07:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_6"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 82,
+        "threadId": "thread_82",
+        "from": {
+          "name": "Emily Rodriguez",
+          "email": "emily.r@startupventures.co"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Investor Deck Review",
+        "snippet": "Can you review our updated investor deck? We're presenting to Sequoia next week.",
+        "body": "Can you review our updated investor deck? We're presenting to Sequoia next week.",
+        "date": "2026-02-15T09:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "CATEGORY_PRIMARY",
+          "label_1",
+          "label_11"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": true,
+        "snoozeUntil": "2026-02-25T08:00:00Z",
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 83,
+        "threadId": "thread_83",
+        "from": {
+          "name": "Tom Bradley",
+          "email": "tom.bradley@realtyhome.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Mortgage Pre-approval Documents",
+        "snippet": "Please submit the following documents for mortgage pre-approval: pay stubs, tax returns, bank statements.",
+        "body": "Please submit the following documents for mortgage pre-approval: pay stubs, tax returns, bank statements.",
+        "date": "2026-02-12T10:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "CATEGORY_PRIMARY",
+          "label_3"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": true,
+        "snoozeUntil": "2026-02-26T09:00:00Z",
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 84,
+        "threadId": "thread_84",
+        "from": {
+          "name": "Ana Gutierrez",
+          "email": "ana.g@globalhealth.org"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Annual Check-up Reminder",
+        "snippet": "Hi Alex, it's been a year since your last check-up. Please schedule an appointment at your convenience.",
+        "body": "Hi Alex, it's been a year since your last check-up. Please schedule an appointment at your convenience.",
+        "date": "2026-02-10T08:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "CATEGORY_PRIMARY",
+          "label_7"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": true,
+        "snoozeUntil": "2026-03-01T08:00:00Z",
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 85,
+        "threadId": "thread_85",
+        "from": {
+          "name": "Sarah Chen",
+          "email": "sarah.chen@techcorp.io"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Meeting notes: Sprint planning",
+        "snippet": "Sprint 14 goals: Complete auth refactor, start dashboard redesign, fix top 5 bugs.",
+        "body": "Sprint 14 goals: Complete auth refactor, start dashboard redesign, fix top 5 bugs.",
+        "date": "2026-02-10T11:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "CATEGORY_PRIMARY",
+          "label_1",
+          "label_10"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": true,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 86,
+        "threadId": "thread_86",
+        "from": {
+          "name": "Nate Patel",
+          "email": "nate.patel@devops.tools"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Server maintenance complete",
+        "snippet": "All servers have been updated to the latest patch. No downtime observed. Monitoring for 24h.",
+        "body": "All servers have been updated to the latest patch. No downtime observed. Monitoring for 24h.",
+        "date": "2026-02-08T22:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "CATEGORY_PRIMARY",
+          "label_1"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": true,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 87,
+        "threadId": "thread_87",
+        "from": {
+          "name": "Marcus Williams",
+          "email": "marcus.w@designhub.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Icon library update",
+        "snippet": "Updated the icon library with 50 new icons. Download link in the design Slack channel.",
+        "body": "Updated the icon library with 50 new icons. Download link in the design Slack channel.",
+        "date": "2026-02-06T14:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "CATEGORY_PRIMARY",
+          "label_1"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": true,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 88,
+        "threadId": "thread_88",
+        "from": {
+          "name": "Amazon",
+          "email": "ship-confirm@amazon.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Your order has shipped: Mechanical Keyboard",
+        "snippet": "Your order #114-3847291-5738261 has shipped. Estimated delivery: Feb 10.",
+        "body": "Your order #114-3847291-5738261 has shipped. Estimated delivery: Feb 10.",
+        "date": "2026-02-05T08:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "CATEGORY_UPDATES",
+          "label_5"
+        ],
+        "category": "updates",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": true,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 89,
+        "threadId": "thread_89",
+        "from": {
+          "name": "Unknown Sender",
+          "email": "prince.of.lagos@hotmail.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "You have inherited $5,000,000",
+        "snippet": "Dear beneficiary, you have been selected to receive a sum of five million dollars...",
+        "body": "Dear beneficiary, you have been selected to receive a sum of five million dollars...",
+        "date": "2026-02-20T03:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": true,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 90,
+        "threadId": "thread_90",
+        "from": {
+          "name": "Casino Online",
+          "email": "winner@luckycasino.xxx"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Congratulations! You won $10,000!",
+        "snippet": "Click here to claim your prize. Limited time offer. Act now!",
+        "body": "Click here to claim your prize. Limited time offer. Act now!",
+        "date": "2026-02-19T02:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": true,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 91,
+        "threadId": "thread_91",
+        "from": {
+          "name": "Flash Sale",
+          "email": "deals@cheapelectronics.biz"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "AMAZING DEAL: iPhone for $1!!!",
+        "snippet": "Limited stock! Get the latest iPhone for only $1. Click here before it's gone!",
+        "body": "Limited stock! Get the latest iPhone for only $1. Click here before it's gone!",
+        "date": "2026-02-18T05:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": true,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 92,
+        "threadId": "thread_92",
+        "from": {
+          "name": "Newsletter Spam",
+          "email": "updates@randomnews247.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "You won't believe what happened next",
+        "snippet": "Click here for the most shocking news of 2026. This will change everything you know!",
+        "body": "Click here for the most shocking news of 2026. This will change everything you know!",
+        "date": "2026-02-17T03:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": true,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 93,
+        "threadId": "thread_93",
+        "from": {
+          "name": "Crypto Gains",
+          "email": "invest@cryptomoon.xyz"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Turn $100 into $100,000 with this coin!",
+        "snippet": "The next Bitcoin is here. Invest now before it's too late. Guaranteed 1000x returns.",
+        "body": "The next Bitcoin is here. Invest now before it's too late. Guaranteed 1000x returns.",
+        "date": "2026-02-22T01:00:00Z",
+        "isRead": false,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": true,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 94,
+        "threadId": "thread_94",
+        "from": {
+          "name": "Weight Loss Miracle",
+          "email": "health@dietpills4u.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Lose 30 pounds in 30 days!",
+        "snippet": "Revolutionary new supplement burns fat while you sleep. No exercise needed!",
+        "body": "Revolutionary new supplement burns fat while you sleep. No exercise needed!",
+        "date": "2026-02-21T04:00:00Z",
+        "isRead": false,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": true,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 95,
+        "threadId": "thread_95",
+        "from": {
+          "name": "Lottery Winner",
+          "email": "claims@eurolottery.scam"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Your email won the EU Lottery!",
+        "snippet": "Your email address was selected in our annual draw. You've won EUR 750,000.",
+        "body": "Your email address was selected in our annual draw. You've won EUR 750,000.",
+        "date": "2026-02-20T06:00:00Z",
+        "isRead": false,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": true,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 96,
+        "threadId": "thread_96",
+        "from": {
+          "name": "Account Alert",
+          "email": "security@bankofamerica-verify.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Urgent: Verify your account now",
+        "snippet": "Your Bank of America account has been suspended. Click here to verify your identity.",
+        "body": "Your Bank of America account has been suspended. Click here to verify your identity.",
+        "date": "2026-02-19T03:00:00Z",
+        "isRead": false,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": true,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 97,
+        "threadId": "thread_97",
+        "from": {
+          "name": "Free Gift Cards",
+          "email": "rewards@amazongiftcard.fake"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Claim your $500 Amazon Gift Card",
+        "snippet": "You've been selected to receive a $500 Amazon Gift Card. Complete a short survey to claim.",
+        "body": "You've been selected to receive a $500 Amazon Gift Card. Complete a short survey to claim.",
+        "date": "2026-02-18T02:00:00Z",
+        "isRead": false,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": true,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 98,
+        "threadId": "thread_98",
+        "from": {
+          "name": "Alex Johnson",
+          "email": "alex.johnson@gmail.com"
+        },
+        "to": [
+          {
+            "name": "Sophie Laurent",
+            "email": "sophie.l@eurodesign.fr"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Re: Conference Talk Proposal",
+        "snippet": "Hi Sophie, Thank you for the invitation to speak at EuroDesign Summit. I'd be happy to present on...",
+        "body": "Hi Sophie, Thank you for the invitation to speak at EuroDesign Summit. I'd be happy to present on...",
+        "date": "2026-02-23T20:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "DRAFT"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": true,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 99,
+        "threadId": "thread_99",
+        "from": {
+          "name": "Alex Johnson",
+          "email": "alex.johnson@gmail.com"
+        },
+        "to": [
+          {
+            "name": "Sarah Chen",
+            "email": "sarah.chen@techcorp.io"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Project Proposal: AI-Powered Analytics",
+        "snippet": "Dear Sarah, I'd like to propose a new project for Q2: building an AI-powered analytics dashboard that...",
+        "body": "Dear Sarah, I'd like to propose a new project for Q2: building an AI-powered analytics dashboard that...",
+        "date": "2026-02-22T21:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "DRAFT"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": true,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 100,
+        "threadId": "thread_100",
+        "from": {
+          "name": "Alex Johnson",
+          "email": "alex.johnson@gmail.com"
+        },
+        "to": [
+          {
+            "name": "Sarah Chen",
+            "email": "sarah.chen@techcorp.io"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Re: Team Dinner",
+        "snippet": "March 7th works for me! Zafferano is a great choice. See you all there.",
+        "body": "March 7th works for me! Zafferano is a great choice. See you all there.",
+        "date": "2026-02-19T13:30:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "SENT"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": true,
+        "isMuted": false
+      },
+      {
+        "id": 101,
+        "threadId": "thread_101",
+        "from": {
+          "name": "Alex Johnson",
+          "email": "alex.johnson@gmail.com"
+        },
+        "to": [
+          {
+            "name": "David Kim",
+            "email": "david.kim@financeplus.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Budget Approval Request",
+        "snippet": "Hi David, I need approval for the Q2 infrastructure budget. Attached is the breakdown.",
+        "body": "Hi David, I need approval for the Q2 infrastructure budget. Attached is the breakdown.",
+        "date": "2026-02-18T16:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "SENT"
+        ],
+        "category": "primary",
+        "hasAttachments": true,
+        "attachments": [
+          {
+            "name": "Q2_Budget.xlsx",
+            "size": "230 KB"
+          }
+        ],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": true,
+        "isMuted": false
+      },
+      {
+        "id": 102,
+        "threadId": "thread_102",
+        "from": {
+          "name": "Alex Johnson",
+          "email": "alex.johnson@gmail.com"
+        },
+        "to": [
+          {
+            "name": "Robert Singh",
+            "email": "robert.singh@university.edu"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Recommendation Letter",
+        "snippet": "Dear Robert, I'm happy to write a recommendation letter for your graduate program. I've attached it here.",
+        "body": "Dear Robert, I'm happy to write a recommendation letter for your graduate program. I've attached it here.",
+        "date": "2026-02-16T10:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "SENT"
+        ],
+        "category": "primary",
+        "hasAttachments": true,
+        "attachments": [
+          {
+            "name": "Recommendation_RobertSingh.pdf",
+            "size": "180 KB"
+          }
+        ],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": true,
+        "isMuted": false
+      },
+      {
+        "id": 103,
+        "threadId": "thread_103",
+        "from": {
+          "name": "HR Team",
+          "email": "hr@techcorp.io"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Re: Office Snack Preferences Survey",
+        "snippet": "Thanks everyone for your responses! We'll update the snack selection based on your preferences.",
+        "body": "Thanks everyone for your responses! We'll update the snack selection based on your preferences.",
+        "date": "2026-02-17T15:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "CATEGORY_PRIMARY",
+          "label_12"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": true,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": true
+      },
+      {
+        "id": 104,
+        "threadId": "thread_104",
+        "from": {
+          "name": "Sarah Chen",
+          "email": "sarah.chen@techcorp.io"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Re: Quarterly Team Dinner",
+        "snippet": "March 7th is perfect! I'll make the reservation for 8 people. Any dietary restrictions?",
+        "body": "March 7th is perfect! I'll make the reservation for 8 people. Any dietary restrictions?",
+        "date": "2026-02-19T14:30:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_1"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 105,
+        "threadId": "thread_105",
+        "from": {
+          "name": "Priya Sharma",
+          "email": "priya.sharma@cloudnine.dev"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Code Review Request: auth-service PR #42",
+        "snippet": "Hey Alex, can you review my PR for the OAuth2 PKCE implementation? It's about 400 lines.",
+        "body": "Hey Alex, can you review my PR for the OAuth2 PKCE implementation? It's about 400 lines.",
+        "date": "2026-02-18T09:00:00Z",
+        "isRead": false,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_1",
+          "label_9"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 106,
+        "threadId": "thread_106",
+        "from": {
+          "name": "Ryan Cooper",
+          "email": "ryan.cooper@saasplatform.io"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "SaaS Platform Q1 Pricing Update",
+        "snippet": "Heads up - we're adjusting enterprise tier pricing starting March 1st. Existing contracts unaffected.",
+        "body": "Heads up - we're adjusting enterprise tier pricing starting March 1st. Existing contracts unaffected.",
+        "date": "2026-02-17T14:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_1"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 107,
+        "threadId": "thread_107",
+        "from": {
+          "name": "Kevin Zhao",
+          "email": "kevin.zhao@quantumlab.tech"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Lab Tour Invitation",
+        "snippet": "We're hosting an open lab day on March 5th. Would love to show you our new quantum processor setup.",
+        "body": "We're hosting an open lab day on March 5th. Would love to show you our new quantum processor setup.",
+        "date": "2026-02-16T11:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_2"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 108,
+        "threadId": "thread_108",
+        "from": {
+          "name": "Jennifer Wu",
+          "email": "jennifer.wu@biomedresearch.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "BioMed Conference Recap",
+        "snippet": "Great seeing you at the conference! Here are the slides from the panel we discussed.",
+        "body": "Great seeing you at the conference! Here are the slides from the panel we discussed.",
+        "date": "2026-02-15T16:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_8"
+        ],
+        "category": "primary",
+        "hasAttachments": true,
+        "attachments": [
+          {
+            "name": "BioMed_Panel_Slides.pdf",
+            "size": "3.8 MB"
+          }
+        ],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 109,
+        "threadId": "thread_109",
+        "from": {
+          "name": "Maya Patel",
+          "email": "maya.patel@techcorp.io"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Performance Review Self-Assessment Due",
+        "snippet": "Reminder: please submit your self-assessment by end of day Friday. Template link in the HR portal.",
+        "body": "Reminder: please submit your self-assessment by end of day Friday. Template link in the HR portal.",
+        "date": "2026-02-14T09:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": true,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_1",
+          "label_12",
+          "label_17"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 110,
+        "threadId": "thread_110",
+        "from": {
+          "name": "Daniel Thompson",
+          "email": "daniel.t@architectsllp.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Permit Application Status",
+        "snippet": "Good news - the city approved our renovation permit. Construction can begin March 10th.",
+        "body": "Good news - the city approved our renovation permit. Construction can begin March 10th.",
+        "date": "2026-02-13T15:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 111,
+        "threadId": "thread_111",
+        "from": {
+          "name": "Google",
+          "email": "no-reply@google.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Your Google Cloud billing summary",
+        "snippet": "January 2026 summary: Total spend $234.56. Top services: Compute Engine, Cloud Storage, BigQuery.",
+        "body": "January 2026 summary: Total spend $234.56. Top services: Compute Engine, Cloud Storage, BigQuery.",
+        "date": "2026-02-01T06:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_UPDATES",
+          "label_3",
+          "label_15"
+        ],
+        "category": "updates",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 112,
+        "threadId": "thread_112",
+        "from": {
+          "name": "Medium",
+          "email": "noreply@medium.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Daily Digest: Top stories in Technology",
+        "snippet": "Trending: \"The end of traditional databases,\" \"Why WebAssembly changes everything,\" \"Lessons from building at scale.\"",
+        "body": "Trending: \"The end of traditional databases,\" \"Why WebAssembly changes everything,\" \"Lessons from building at scale.\"",
+        "date": "2026-02-01T07:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_FORUMS",
+          "label_6"
+        ],
+        "category": "forums",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 113,
+        "threadId": "thread_113",
+        "from": {
+          "name": "LinkedIn",
+          "email": "notifications@linkedin.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Job alert: Senior Engineering Manager",
+        "snippet": "12 new jobs matching your preferences. Top match: Senior Engineering Manager at Stripe - San Francisco.",
+        "body": "12 new jobs matching your preferences. Top match: Senior Engineering Manager at Stripe - San Francisco.",
+        "date": "2026-01-31T08:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_SOCIAL"
+        ],
+        "category": "social",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 114,
+        "threadId": "thread_114",
+        "from": {
+          "name": "Netflix",
+          "email": "info@mailer.netflix.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "New arrivals you might enjoy",
+        "snippet": "Based on your watching: \"The Algorithm\" (new series), \"Code Black\" (documentary), \"Silicon Valley: The Return.\"",
+        "body": "Based on your watching: \"The Algorithm\" (new series), \"Code Black\" (documentary), \"Silicon Valley: The Return.\"",
+        "date": "2026-01-30T06:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PROMOTIONS"
+        ],
+        "category": "promotions",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 115,
+        "threadId": "thread_115",
+        "from": {
+          "name": "James O'Brien",
+          "email": "james.obrien@lawfirm.legal"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Annual Retainer Renewal",
+        "snippet": "Alex, our retainer agreement is up for renewal in March. Let's schedule a call to discuss terms.",
+        "body": "Alex, our retainer agreement is up for renewal in March. Let's schedule a call to discuss terms.",
+        "date": "2026-01-28T10:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_3"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 116,
+        "threadId": "thread_116",
+        "from": {
+          "name": "GitHub",
+          "email": "notifications@github.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "[techcorp/frontend] Release v3.2.0",
+        "snippet": "New release: v3.2.0 - Dashboard redesign, improved accessibility, performance optimizations.",
+        "body": "New release: v3.2.0 - Dashboard redesign, improved accessibility, performance optimizations.",
+        "date": "2026-01-27T16:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_SOCIAL",
+          "label_1"
+        ],
+        "category": "social",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 117,
+        "threadId": "thread_117",
+        "from": {
+          "name": "Omar Al-Rashid",
+          "email": "omar.ar@consulting.group"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Digital Transformation Assessment",
+        "snippet": "Attached is our initial assessment of your digital transformation readiness. Executive summary on page 3.",
+        "body": "Attached is our initial assessment of your digital transformation readiness. Executive summary on page 3.",
+        "date": "2026-01-25T09:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_1",
+          "label_19"
+        ],
+        "category": "primary",
+        "hasAttachments": true,
+        "attachments": [
+          {
+            "name": "DT_Assessment_2026.pdf",
+            "size": "4.5 MB"
+          }
+        ],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 118,
+        "threadId": "thread_118",
+        "from": {
+          "name": "Morning Brew",
+          "email": "crew@morningbrew.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Daily Brew: Tech IPOs heat up",
+        "snippet": "Three tech companies filed S-1s this week. The IPO market is back in full swing.",
+        "body": "Three tech companies filed S-1s this week. The IPO market is back in full swing.",
+        "date": "2026-01-24T06:30:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_6"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 119,
+        "threadId": "thread_119",
+        "from": {
+          "name": "Aisha Mohammed",
+          "email": "aisha.m@edtech.academy"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "New Course: Kubernetes Mastery",
+        "snippet": "We just launched \"Kubernetes Mastery\" - from basics to production. Early enrollment discount: 30% off.",
+        "body": "We just launched \"Kubernetes Mastery\" - from basics to production. Early enrollment discount: 30% off.",
+        "date": "2026-01-22T10:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PROMOTIONS",
+          "label_8"
+        ],
+        "category": "promotions",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 120,
+        "threadId": "thread_120",
+        "from": {
+          "name": "Rachel Foster",
+          "email": "rachel.foster@nonprofitaid.org"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Volunteer Appreciation Dinner",
+        "snippet": "You're invited to our annual volunteer appreciation dinner on Feb 8th. RSVP by Jan 31.",
+        "body": "You're invited to our annual volunteer appreciation dinner on Feb 8th. RSVP by Jan 31.",
+        "date": "2026-01-20T12:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_2"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 121,
+        "threadId": "thread_121",
+        "from": {
+          "name": "Google",
+          "email": "no-reply@accounts.google.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "2-Step Verification: New phone added",
+        "snippet": "A new phone was added to your 2-Step Verification. If you didn't do this, review your security settings.",
+        "body": "A new phone was added to your 2-Step Verification. If you didn't do this, review your security settings.",
+        "date": "2026-01-19T15:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_UPDATES"
+        ],
+        "category": "updates",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 122,
+        "threadId": "thread_122",
+        "from": {
+          "name": "David Kim",
+          "email": "david.kim@financeplus.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Year-End Financial Summary 2025",
+        "snippet": "Attached: your 2025 financial summary with investment returns, tax estimates, and 2026 planning recommendations.",
+        "body": "Attached: your 2025 financial summary with investment returns, tax estimates, and 2026 planning recommendations.",
+        "date": "2026-01-18T09:00:00Z",
+        "isRead": true,
+        "isStarred": true,
+        "starType": "yellow-star",
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_3",
+          "label_19"
+        ],
+        "category": "primary",
+        "hasAttachments": true,
+        "attachments": [
+          {
+            "name": "2025_YearEnd_Summary.pdf",
+            "size": "2.3 MB"
+          }
+        ],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 123,
+        "threadId": "thread_123",
+        "from": {
+          "name": "Lisa Nakamura",
+          "email": "lisa.n@creativeagency.co"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Portfolio Website Mockups",
+        "snippet": "Three mockup options for your personal portfolio site. Modern, minimal, or creative direction?",
+        "body": "Three mockup options for your personal portfolio site. Modern, minimal, or creative direction?",
+        "date": "2026-01-17T13:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_2"
+        ],
+        "category": "primary",
+        "hasAttachments": true,
+        "attachments": [
+          {
+            "name": "Portfolio_Mockups.pdf",
+            "size": "12.5 MB"
+          }
+        ],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 124,
+        "threadId": "thread_124",
+        "from": {
+          "name": "Vercel",
+          "email": "notifications@vercel.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Build failed: staging branch",
+        "snippet": "Build #4821 failed for staging. Error: TypeScript compilation error in src/components/Dashboard.tsx:47.",
+        "body": "Build #4821 failed for staging. Error: TypeScript compilation error in src/components/Dashboard.tsx:47.",
+        "date": "2026-01-16T02:30:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_UPDATES",
+          "label_1"
+        ],
+        "category": "updates",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 125,
+        "threadId": "thread_125",
+        "from": {
+          "name": "Hannah Brooks",
+          "email": "hannah.b@fitnessfirst.com"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "February Fitness Challenge",
+        "snippet": "Join our 28-day fitness challenge! Daily workouts, nutrition tips, and weekly check-ins. Starts Feb 1.",
+        "body": "Join our 28-day fitness challenge! Daily workouts, nutrition tips, and weekly check-ins. Starts Feb 1.",
+        "date": "2026-01-15T10:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_7"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 126,
+        "threadId": "thread_16",
+        "from": {
+          "name": "Alex Johnson",
+          "email": "alex.johnson@gmail.com"
+        },
+        "to": [
+          {
+            "name": "Michelle Park",
+            "email": "michelle.park@mediaco.tv"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Re: Interview Request: Tech Innovation Panel",
+        "snippet": "Hi Michelle, I'd be happy to participate. Next Tuesday or Wednesday afternoon works best for me.",
+        "body": "Hi Michelle, I'd be happy to participate. Next Tuesday or Wednesday afternoon works best for me.",
+        "date": "2026-02-20T09:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "SENT"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": true,
+        "isMuted": false
+      },
+      {
+        "id": 127,
+        "threadId": "thread_127",
+        "from": {
+          "name": "Alex Johnson",
+          "email": "alex.johnson@gmail.com"
+        },
+        "to": [
+          {
+            "name": "Sarah Chen",
+            "email": "sarah.chen@techcorp.io"
+          },
+          {
+            "name": "Maya Patel",
+            "email": "maya.patel@techcorp.io"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Meeting Agenda: Product Strategy",
+        "snippet": "Team, here's the agenda for our product strategy meeting on Thursday. Please review and add any items.",
+        "body": "Team, here's the agenda for our product strategy meeting on Thursday. Please review and add any items.",
+        "date": "2026-02-19T08:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "SENT"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": true,
+        "isMuted": false
+      },
+      {
+        "id": 128,
+        "threadId": "thread_128",
+        "from": {
+          "name": "Alex Johnson",
+          "email": "alex.johnson@gmail.com"
+        },
+        "to": [
+          {
+            "name": "Lisa Nakamura",
+            "email": "lisa.n@creativeagency.co"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Feedback on Design Mockups",
+        "snippet": "Hi Lisa, love direction #2 (minimal). A few tweaks: can we try a darker header and add a project filter?",
+        "body": "Hi Lisa, love direction #2 (minimal). A few tweaks: can we try a darker header and add a project filter?",
+        "date": "2026-02-17T14:00:00Z",
+        "isRead": true,
+        "isStarred": false,
+        "starType": null,
+        "isImportant": false,
+        "labels": [
+          "SENT"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": true,
+        "isMuted": false
+      },
+      {
+        "id": 129,
+        "threadId": "thread_129",
+        "from": {
+          "name": "Sarah Chen",
+          "email": "sarah.chen@techcorp.io"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "URGENT: Production database issue",
+        "snippet": "Database connections maxing out. Need immediate attention. I'm pulling in the on-call team.",
+        "body": "Database connections maxing out. Need immediate attention. I'm pulling in the on-call team.",
+        "date": "2026-02-14T02:00:00Z",
+        "isRead": true,
+        "isStarred": true,
+        "starType": "red-bang",
+        "isImportant": true,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_1",
+          "label_17"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      },
+      {
+        "id": 130,
+        "threadId": "thread_130",
+        "from": {
+          "name": "Kevin Zhao",
+          "email": "kevin.zhao@quantumlab.tech"
+        },
+        "to": [
+          {
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com"
+          }
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Interesting paper on LLM optimization",
+        "snippet": "Found this paper on efficient LLM inference. The pruning technique is fascinating.",
+        "body": "Found this paper on efficient LLM inference. The pruning technique is fascinating.",
+        "date": "2026-02-12T11:00:00Z",
+        "isRead": true,
+        "isStarred": true,
+        "starType": "purple-question",
+        "isImportant": false,
+        "labels": [
+          "INBOX",
+          "CATEGORY_PRIMARY",
+          "label_8",
+          "label_19"
+        ],
+        "category": "primary",
+        "hasAttachments": false,
+        "attachments": [],
+        "isSnoozed": false,
+        "snoozeUntil": null,
+        "isTrashed": false,
+        "isSpam": false,
+        "isArchived": false,
+        "isDraft": false,
+        "isSent": false,
+        "isMuted": false
+      }
+    ],
+    "labels": [
+      {
+        "id": "INBOX",
+        "name": "Inbox",
+        "type": "system",
+        "color": null,
+        "visible": true,
+        "parentId": null,
+        "messageCount": 104,
+        "unreadCount": 19
+      },
+      {
+        "id": "STARRED",
+        "name": "Starred",
+        "type": "system",
+        "color": null,
+        "visible": true,
+        "parentId": null,
+        "messageCount": 11,
+        "unreadCount": 3
+      },
+      {
+        "id": "SNOOZED",
+        "name": "Snoozed",
+        "type": "system",
+        "color": null,
+        "visible": true,
+        "parentId": null,
+        "messageCount": 3,
+        "unreadCount": 0
+      },
+      {
+        "id": "SENT",
+        "name": "Sent",
+        "type": "system",
+        "color": null,
+        "visible": true,
+        "parentId": null,
+        "messageCount": 7,
+        "unreadCount": 0
+      },
+      {
+        "id": "DRAFT",
+        "name": "Drafts",
+        "type": "system",
+        "color": null,
+        "visible": true,
+        "parentId": null,
+        "messageCount": 2,
+        "unreadCount": 0
+      },
+      {
+        "id": "IMPORTANT",
+        "name": "Important",
+        "type": "system",
+        "color": null,
+        "visible": true,
+        "parentId": null,
+        "messageCount": 15,
+        "unreadCount": 7
+      },
+      {
+        "id": "ALL_MAIL",
+        "name": "All Mail",
+        "type": "system",
+        "color": null,
+        "visible": true,
+        "parentId": null,
+        "messageCount": 121,
+        "unreadCount": 19
+      },
+      {
+        "id": "SPAM",
+        "name": "Spam",
+        "type": "system",
+        "color": null,
+        "visible": true,
+        "parentId": null,
+        "messageCount": 5,
+        "unreadCount": 5
+      },
+      {
+        "id": "TRASH",
+        "name": "Trash",
+        "type": "system",
+        "color": null,
+        "visible": true,
+        "parentId": null,
+        "messageCount": 4,
+        "unreadCount": 0
+      },
+      {
+        "id": "CATEGORY_PRIMARY",
+        "name": "Primary",
+        "type": "system",
+        "color": null,
+        "visible": false,
+        "parentId": null,
+        "messageCount": 56,
+        "unreadCount": 9
+      },
+      {
+        "id": "CATEGORY_SOCIAL",
+        "name": "Social",
+        "type": "system",
+        "color": null,
+        "visible": false,
+        "parentId": null,
+        "messageCount": 15,
+        "unreadCount": 4
+      },
+      {
+        "id": "CATEGORY_PROMOTIONS",
+        "name": "Promotions",
+        "type": "system",
+        "color": null,
+        "visible": false,
+        "parentId": null,
+        "messageCount": 14,
+        "unreadCount": 2
+      },
+      {
+        "id": "CATEGORY_UPDATES",
+        "name": "Updates",
+        "type": "system",
+        "color": null,
+        "visible": false,
+        "parentId": null,
+        "messageCount": 21,
+        "unreadCount": 3
+      },
+      {
+        "id": "CATEGORY_FORUMS",
+        "name": "Forums",
+        "type": "system",
+        "color": null,
+        "visible": false,
+        "parentId": null,
+        "messageCount": 7,
+        "unreadCount": 1
+      },
+      {
+        "id": "label_1",
+        "name": "Work",
+        "type": "user",
+        "color": {
+          "background": "#2962ff",
+          "text": "#fff"
+        },
+        "visible": true,
+        "parentId": null,
+        "messageCount": 38,
+        "unreadCount": 12
+      },
+      {
+        "id": "label_2",
+        "name": "Personal",
+        "type": "user",
+        "color": {
+          "background": "#2a8547",
+          "text": "#fff"
+        },
+        "visible": true,
+        "parentId": null,
+        "messageCount": 9,
+        "unreadCount": 0
+      },
+      {
+        "id": "label_3",
+        "name": "Finance",
+        "type": "user",
+        "color": {
+          "background": "#e37400",
+          "text": "#fff"
+        },
+        "visible": true,
+        "parentId": null,
+        "messageCount": 10,
+        "unreadCount": 0
+      },
+      {
+        "id": "label_4",
+        "name": "Travel",
+        "type": "user",
+        "color": {
+          "background": "#13828b",
+          "text": "#fff"
+        },
+        "visible": true,
+        "parentId": null,
+        "messageCount": 3,
+        "unreadCount": 1
+      },
+      {
+        "id": "label_5",
+        "name": "Receipts",
+        "type": "user",
+        "color": {
+          "background": "#d5ae49",
+          "text": "#000"
+        },
+        "visible": true,
+        "parentId": null,
+        "messageCount": 5,
+        "unreadCount": 0
+      },
+      {
+        "id": "label_6",
+        "name": "Newsletters",
+        "type": "user",
+        "color": {
+          "background": "#7e57c2",
+          "text": "#fff"
+        },
+        "visible": true,
+        "parentId": null,
+        "messageCount": 10,
+        "unreadCount": 2
+      },
+      {
+        "id": "label_7",
+        "name": "Health",
+        "type": "user",
+        "color": {
+          "background": "#cc3333",
+          "text": "#fff"
+        },
+        "visible": true,
+        "parentId": null,
+        "messageCount": 3,
+        "unreadCount": 0
+      },
+      {
+        "id": "label_8",
+        "name": "Education",
+        "type": "user",
+        "color": {
+          "background": "#bbdefb",
+          "text": "#1565c0"
+        },
+        "visible": true,
+        "parentId": null,
+        "messageCount": 10,
+        "unreadCount": 0
+      },
+      {
+        "id": "label_9",
+        "name": "Projects",
+        "type": "user",
+        "color": {
+          "background": "#bbdefb",
+          "text": "#1565c0"
+        },
+        "visible": true,
+        "parentId": "label_1",
+        "messageCount": 7,
+        "unreadCount": 4
+      },
+      {
+        "id": "label_10",
+        "name": "Meetings",
+        "type": "user",
+        "color": {
+          "background": "#c8e6c9",
+          "text": "#2e7d32"
+        },
+        "visible": true,
+        "parentId": "label_1",
+        "messageCount": 5,
+        "unreadCount": 1
+      },
+      {
+        "id": "label_11",
+        "name": "Clients",
+        "type": "user",
+        "color": {
+          "background": "#ffe0b2",
+          "text": "#e65100"
+        },
+        "visible": true,
+        "parentId": "label_1",
+        "messageCount": 4,
+        "unreadCount": 1
+      },
+      {
+        "id": "label_12",
+        "name": "HR",
+        "type": "user",
+        "color": {
+          "background": "#e1bee7",
+          "text": "#7b1fa2"
+        },
+        "visible": true,
+        "parentId": "label_1",
+        "messageCount": 2,
+        "unreadCount": 0
+      },
+      {
+        "id": "label_13",
+        "name": "Family",
+        "type": "user",
+        "color": {
+          "background": "#fce4ec",
+          "text": "#880e4f"
+        },
+        "visible": true,
+        "parentId": "label_2",
+        "messageCount": 0,
+        "unreadCount": 0
+      },
+      {
+        "id": "label_14",
+        "name": "Friends",
+        "type": "user",
+        "color": {
+          "background": "#b2dfdb",
+          "text": "#00695c"
+        },
+        "visible": true,
+        "parentId": "label_2",
+        "messageCount": 1,
+        "unreadCount": 0
+      },
+      {
+        "id": "label_15",
+        "name": "Invoices",
+        "type": "user",
+        "color": {
+          "background": "#fff9c4",
+          "text": "#f57f17"
+        },
+        "visible": true,
+        "parentId": "label_3",
+        "messageCount": 3,
+        "unreadCount": 0
+      },
+      {
+        "id": "label_16",
+        "name": "Banking",
+        "type": "user",
+        "color": {
+          "background": "#ffcdd2",
+          "text": "#c62828"
+        },
+        "visible": true,
+        "parentId": "label_3",
+        "messageCount": 1,
+        "unreadCount": 0
+      },
+      {
+        "id": "label_17",
+        "name": "Action Required",
+        "type": "user",
+        "color": {
+          "background": "#b3005e",
+          "text": "#fff"
+        },
+        "visible": true,
+        "parentId": null,
+        "messageCount": 10,
+        "unreadCount": 4
+      },
+      {
+        "id": "label_18",
+        "name": "Waiting For Reply",
+        "type": "user",
+        "color": {
+          "background": "#666",
+          "text": "#fff"
+        },
+        "visible": true,
+        "parentId": null,
+        "messageCount": 2,
+        "unreadCount": 1
+      },
+      {
+        "id": "label_19",
+        "name": "Reference",
+        "type": "user",
+        "color": {
+          "background": "#e0e0e0",
+          "text": "#424242"
+        },
+        "visible": true,
+        "parentId": null,
+        "messageCount": 6,
+        "unreadCount": 0
+      }
+    ],
+    "filters": [
+      {
+        "id": "filter_1",
+        "criteria": {
+          "from": "notifications@github.com",
+          "to": "",
+          "subject": "",
+          "hasWords": "",
+          "doesntHave": "",
+          "hasAttachment": false,
+          "size": null,
+          "sizeUnit": "MB",
+          "sizeComparison": "greater"
+        },
+        "actions": {
+          "label": "label_1",
+          "archive": false,
+          "markRead": false,
+          "star": false,
+          "forward": null,
+          "delete": false,
+          "neverSpam": true,
+          "alwaysImportant": false,
+          "neverImportant": false,
+          "category": null
+        },
+        "enabled": true,
+        "createdAt": "2025-06-10T09:00:00Z"
+      },
+      {
+        "id": "filter_2",
+        "criteria": {
+          "from": "crew@morningbrew.com",
+          "to": "",
+          "subject": "",
+          "hasWords": "",
+          "doesntHave": "",
+          "hasAttachment": false,
+          "size": null,
+          "sizeUnit": "MB",
+          "sizeComparison": "greater"
+        },
+        "actions": {
+          "label": "label_6",
+          "archive": false,
+          "markRead": false,
+          "star": false,
+          "forward": null,
+          "delete": false,
+          "neverSpam": true,
+          "alwaysImportant": false,
+          "neverImportant": false,
+          "category": null
+        },
+        "enabled": true,
+        "createdAt": "2025-07-15T10:00:00Z"
+      },
+      {
+        "id": "filter_3",
+        "criteria": {
+          "from": "",
+          "to": "",
+          "subject": "invoice",
+          "hasWords": "payment receipt",
+          "doesntHave": "",
+          "hasAttachment": false,
+          "size": null,
+          "sizeUnit": "MB",
+          "sizeComparison": "greater"
+        },
+        "actions": {
+          "label": "label_15",
+          "archive": false,
+          "markRead": false,
+          "star": false,
+          "forward": null,
+          "delete": false,
+          "neverSpam": false,
+          "alwaysImportant": false,
+          "neverImportant": false,
+          "category": null
+        },
+        "enabled": true,
+        "createdAt": "2025-08-20T14:00:00Z"
+      },
+      {
+        "id": "filter_4",
+        "criteria": {
+          "from": "",
+          "to": "",
+          "subject": "",
+          "hasWords": "unsubscribe",
+          "doesntHave": "",
+          "hasAttachment": false,
+          "size": null,
+          "sizeUnit": "MB",
+          "sizeComparison": "greater"
+        },
+        "actions": {
+          "label": null,
+          "archive": false,
+          "markRead": false,
+          "star": false,
+          "forward": null,
+          "delete": false,
+          "neverSpam": false,
+          "alwaysImportant": false,
+          "neverImportant": true,
+          "category": "promotions"
+        },
+        "enabled": true,
+        "createdAt": "2025-09-05T11:00:00Z"
+      },
+      {
+        "id": "filter_5",
+        "criteria": {
+          "from": "sarah.chen@techcorp.io",
+          "to": "",
+          "subject": "",
+          "hasWords": "",
+          "doesntHave": "",
+          "hasAttachment": false,
+          "size": null,
+          "sizeUnit": "MB",
+          "sizeComparison": "greater"
+        },
+        "actions": {
+          "label": "label_1",
+          "archive": false,
+          "markRead": false,
+          "star": false,
+          "forward": null,
+          "delete": false,
+          "neverSpam": true,
+          "alwaysImportant": true,
+          "neverImportant": false,
+          "category": null
+        },
+        "enabled": true,
+        "createdAt": "2025-10-12T08:00:00Z"
+      },
+      {
+        "id": "filter_6",
+        "criteria": {
+          "from": "",
+          "to": "",
+          "subject": "",
+          "hasWords": "",
+          "doesntHave": "",
+          "hasAttachment": true,
+          "size": 10,
+          "sizeUnit": "MB",
+          "sizeComparison": "greater"
+        },
+        "actions": {
+          "label": null,
+          "archive": false,
+          "markRead": false,
+          "star": true,
+          "forward": null,
+          "delete": false,
+          "neverSpam": false,
+          "alwaysImportant": false,
+          "neverImportant": false,
+          "category": null
+        },
+        "enabled": true,
+        "createdAt": "2025-11-01T09:00:00Z"
+      },
+      {
+        "id": "filter_7",
+        "criteria": {
+          "from": "no-reply@accounts.google.com",
+          "to": "",
+          "subject": "security",
+          "hasWords": "",
+          "doesntHave": "",
+          "hasAttachment": false,
+          "size": null,
+          "sizeUnit": "MB",
+          "sizeComparison": "greater"
+        },
+        "actions": {
+          "label": null,
+          "archive": false,
+          "markRead": false,
+          "star": false,
+          "forward": null,
+          "delete": false,
+          "neverSpam": true,
+          "alwaysImportant": true,
+          "neverImportant": false,
+          "category": null
+        },
+        "enabled": true,
+        "createdAt": "2025-12-15T10:00:00Z"
+      },
+      {
+        "id": "filter_8",
+        "criteria": {
+          "from": "",
+          "to": "",
+          "subject": "",
+          "hasWords": "meeting agenda standup",
+          "doesntHave": "",
+          "hasAttachment": false,
+          "size": null,
+          "sizeUnit": "MB",
+          "sizeComparison": "greater"
+        },
+        "actions": {
+          "label": "label_10",
+          "archive": false,
+          "markRead": false,
+          "star": false,
+          "forward": null,
+          "delete": false,
+          "neverSpam": false,
+          "alwaysImportant": false,
+          "neverImportant": false,
+          "category": null
+        },
+        "enabled": true,
+        "createdAt": "2026-01-05T08:00:00Z"
+      },
+      {
+        "id": "filter_9",
+        "criteria": {
+          "from": "hr@techcorp.io",
+          "to": "",
+          "subject": "",
+          "hasWords": "",
+          "doesntHave": "",
+          "hasAttachment": false,
+          "size": null,
+          "sizeUnit": "MB",
+          "sizeComparison": "greater"
+        },
+        "actions": {
+          "label": "label_12",
+          "archive": false,
+          "markRead": false,
+          "star": false,
+          "forward": null,
+          "delete": false,
+          "neverSpam": false,
+          "alwaysImportant": false,
+          "neverImportant": false,
+          "category": null
+        },
+        "enabled": true,
+        "createdAt": "2026-01-15T09:00:00Z"
+      },
+      {
+        "id": "filter_10",
+        "criteria": {
+          "from": "alerts@datadog.com",
+          "to": "",
+          "subject": "",
+          "hasWords": "alert critical",
+          "doesntHave": "",
+          "hasAttachment": false,
+          "size": null,
+          "sizeUnit": "MB",
+          "sizeComparison": "greater"
+        },
+        "actions": {
+          "label": "label_17",
+          "archive": false,
+          "markRead": false,
+          "star": true,
+          "forward": "nate.patel@devops.tools",
+          "delete": false,
+          "neverSpam": true,
+          "alwaysImportant": true,
+          "neverImportant": false,
+          "category": null
+        },
+        "enabled": true,
+        "createdAt": "2026-01-20T11:00:00Z"
+      },
+      {
+        "id": "filter_11",
+        "criteria": {
+          "from": "",
+          "to": "",
+          "subject": "",
+          "hasWords": "confidential",
+          "doesntHave": "",
+          "hasAttachment": false,
+          "size": null,
+          "sizeUnit": "MB",
+          "sizeComparison": "greater"
+        },
+        "actions": {
+          "label": "label_1",
+          "archive": false,
+          "markRead": false,
+          "star": false,
+          "forward": null,
+          "delete": false,
+          "neverSpam": false,
+          "alwaysImportant": true,
+          "neverImportant": false,
+          "category": null
+        },
+        "enabled": true,
+        "createdAt": "2026-02-01T10:00:00Z"
+      },
+      {
+        "id": "filter_12",
+        "criteria": {
+          "from": "notifications@linkedin.com",
+          "to": "",
+          "subject": "",
+          "hasWords": "",
+          "doesntHave": "",
+          "hasAttachment": false,
+          "size": null,
+          "sizeUnit": "MB",
+          "sizeComparison": "greater"
+        },
+        "actions": {
+          "label": null,
+          "archive": false,
+          "markRead": false,
+          "star": false,
+          "forward": null,
+          "delete": false,
+          "neverSpam": false,
+          "alwaysImportant": false,
+          "neverImportant": false,
+          "category": "social"
+        },
+        "enabled": true,
+        "createdAt": "2026-02-05T08:00:00Z"
+      }
+    ],
+    "settings": {
+      "theme": "default",
+      "inboxType": "default",
+      "conversationView": true,
+      "density": "default",
+      "previewPane": "none",
+      "keyboardShortcutsEnabled": true,
+      "importanceMarkers": true,
+      "categoriesEnabled": {
+        "primary": true,
+        "social": true,
+        "promotions": true,
+        "updates": true,
+        "forums": true
+      },
+      "enabledStars": [
+        "yellow-star",
+        "orange-star",
+        "red-star",
+        "purple-star",
+        "blue-star",
+        "green-star",
+        "yellow-bang",
+        "red-bang",
+        "purple-question",
+        "orange-guillemet",
+        "blue-info"
+      ],
+      "dynamicEmail": true,
+      "hoverActions": true,
+      "buttonLabels": "icons",
+      "desktopNotifications": "off",
+      "multipleInboxSections": [
+        {
+          "query": "is:starred",
+          "name": "Starred",
+          "maxMessages": 25
+        },
+        {
+          "query": "is:snoozed",
+          "name": "Snoozed",
+          "maxMessages": 25
+        },
+        {
+          "query": "label:Work",
+          "name": "Work",
+          "maxMessages": 25
+        },
+        {
+          "query": "",
+          "name": "Section 4",
+          "maxMessages": 25
+        },
+        {
+          "query": "",
+          "name": "Section 5",
+          "maxMessages": 25
+        }
+      ],
+      "multipleInboxPosition": "right",
+      "sendAndArchive": true,
+      "undoSendDelay": 5,
+      "defaultReplyBehavior": "reply",
+      "nudges": {
+        "suggestEmailsToReply": true,
+        "suggestEmailsToFollowUp": true
+      },
+      "autoAdvance": "newer",
+      "language": "English (US)",
+      "maxPageSize": 50
+    },
+    "contacts": [
+      {
+        "id": "contact_01",
+        "name": "Sarah Chen",
+        "email": "sarah.chen@techcorp.io",
+        "avatarColor": "#EA4335",
+        "isFrequent": true
+      },
+      {
+        "id": "contact_02",
+        "name": "Marcus Williams",
+        "email": "marcus.w@designhub.com",
+        "avatarColor": "#34A853",
+        "isFrequent": true
+      },
+      {
+        "id": "contact_03",
+        "name": "Emily Rodriguez",
+        "email": "emily.r@startupventures.co",
+        "avatarColor": "#FBBC04",
+        "isFrequent": true
+      },
+      {
+        "id": "contact_04",
+        "name": "James O'Brien",
+        "email": "james.obrien@lawfirm.legal",
+        "avatarColor": "#4285F4",
+        "isFrequent": false
+      },
+      {
+        "id": "contact_05",
+        "name": "Priya Sharma",
+        "email": "priya.sharma@cloudnine.dev",
+        "avatarColor": "#9C27B0",
+        "isFrequent": true
+      },
+      {
+        "id": "contact_06",
+        "name": "David Kim",
+        "email": "david.kim@financeplus.com",
+        "avatarColor": "#FF5722",
+        "isFrequent": true
+      },
+      {
+        "id": "contact_07",
+        "name": "Lisa Nakamura",
+        "email": "lisa.n@creativeagency.co",
+        "avatarColor": "#009688",
+        "isFrequent": false
+      },
+      {
+        "id": "contact_08",
+        "name": "Tom Bradley",
+        "email": "tom.bradley@realtyhome.com",
+        "avatarColor": "#795548",
+        "isFrequent": false
+      },
+      {
+        "id": "contact_09",
+        "name": "Ana Gutierrez",
+        "email": "ana.g@globalhealth.org",
+        "avatarColor": "#E91E63",
+        "isFrequent": true
+      },
+      {
+        "id": "contact_10",
+        "name": "Robert Singh",
+        "email": "robert.singh@university.edu",
+        "avatarColor": "#3F51B5",
+        "isFrequent": false
+      },
+      {
+        "id": "contact_11",
+        "name": "Michelle Park",
+        "email": "michelle.park@mediaco.tv",
+        "avatarColor": "#FF9800",
+        "isFrequent": true
+      },
+      {
+        "id": "contact_12",
+        "name": "Carlos Mendez",
+        "email": "carlos.m@logisticspro.net",
+        "avatarColor": "#607D8B",
+        "isFrequent": false
+      },
+      {
+        "id": "contact_13",
+        "name": "Rachel Foster",
+        "email": "rachel.foster@nonprofitaid.org",
+        "avatarColor": "#8BC34A",
+        "isFrequent": false
+      },
+      {
+        "id": "contact_14",
+        "name": "Kevin Zhao",
+        "email": "kevin.zhao@quantumlab.tech",
+        "avatarColor": "#00BCD4",
+        "isFrequent": true
+      },
+      {
+        "id": "contact_15",
+        "name": "Sophie Laurent",
+        "email": "sophie.l@eurodesign.fr",
+        "avatarColor": "#673AB7",
+        "isFrequent": false
+      },
+      {
+        "id": "contact_16",
+        "name": "Nate Patel",
+        "email": "nate.patel@devops.tools",
+        "avatarColor": "#2196F3",
+        "isFrequent": true
+      },
+      {
+        "id": "contact_17",
+        "name": "Hannah Brooks",
+        "email": "hannah.b@fitnessfirst.com",
+        "avatarColor": "#F44336",
+        "isFrequent": false
+      },
+      {
+        "id": "contact_18",
+        "name": "Omar Al-Rashid",
+        "email": "omar.ar@consulting.group",
+        "avatarColor": "#CDDC39",
+        "isFrequent": false
+      },
+      {
+        "id": "contact_19",
+        "name": "Jennifer Wu",
+        "email": "jennifer.wu@biomedresearch.com",
+        "avatarColor": "#FF6F00",
+        "isFrequent": true
+      },
+      {
+        "id": "contact_20",
+        "name": "Daniel Thompson",
+        "email": "daniel.t@architectsllp.com",
+        "avatarColor": "#455A64",
+        "isFrequent": false
+      },
+      {
+        "id": "contact_21",
+        "name": "Maya Patel",
+        "email": "maya.patel@techcorp.io",
+        "avatarColor": "#7B1FA2",
+        "isFrequent": true
+      },
+      {
+        "id": "contact_22",
+        "name": "Chris Evans",
+        "email": "chris.evans@sportsnews.com",
+        "avatarColor": "#1B5E20",
+        "isFrequent": false
+      },
+      {
+        "id": "contact_23",
+        "name": "Aisha Mohammed",
+        "email": "aisha.m@edtech.academy",
+        "avatarColor": "#BF360C",
+        "isFrequent": false
+      },
+      {
+        "id": "contact_24",
+        "name": "Ryan Cooper",
+        "email": "ryan.cooper@saasplatform.io",
+        "avatarColor": "#0097A7",
+        "isFrequent": true
+      }
+    ],
+    "blockedSenders": [
+      {
+        "email": "spam@marketing-blast.com",
+        "blockedAt": "2025-11-15T10:00:00Z"
+      },
+      {
+        "email": "annoying@daily-deals.biz",
+        "blockedAt": "2025-12-20T14:00:00Z"
+      },
+      {
+        "email": "noreply@fake-bank-alert.com",
+        "blockedAt": "2026-01-10T09:00:00Z"
+      },
+      {
+        "email": "offers@shadydeals.xyz",
+        "blockedAt": "2026-01-25T16:00:00Z"
+      },
+      {
+        "email": "winner@prize-notification.scam",
+        "blockedAt": "2026-02-05T11:00:00Z"
+      }
+    ],
+    "currentUser": {
+      "id": "user_1",
+      "name": "Alex Johnson",
+      "email": "alex.johnson@gmail.com",
+      "avatarColor": "#1a73e8"
+    },
+    "_nextEmailId": 131,
+    "_nextLabelId": 30,
+    "_nextFilterId": 20
+  }
+]
